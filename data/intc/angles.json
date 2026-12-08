@@ -1,0 +1,348 @@
+{
+ "angles": [
+  {
+   "id": "cash",
+   "name": "现金自给",
+   "question": "DCAI 能否抵消 PC 下滑，资金缺口靠什么补",
+   "status": "警惕",
+   "judgment": "Q4 指引显示 PC 下滑造成的毛利损失大于收入损失；CFO 称 2027 年大概率没有正自由现金流。前三季外部融资远超当期缺口，相当于为 2027 年扩产提前储备。",
+   "basis": "Q4 指引：营收 150–160 亿美元、non-GAAP 毛利率 38%（Q3 实际 44.1%）；业绩会 CFO 关于 2027 年自由现金流的表述",
+   "updated": "26Q3",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "id": "foundry",
+   "name": "Foundry 能否成立",
+   "question": "能否成为可信的第二家先进制程供应商",
+   "status": "中性",
+   "judgment": "18A-P 签下首个外部客户（匿名），Microsoft 成为 EMIB 封装客户；14A 客户尚未确认，外部收入规模未知。",
+   "basis": "11/18 陈立武公开表态；Microsoft 与 Intel 的公告报道",
+   "updated": "26Q3",
+   "source": "https://www.trendforce.com/news/2026/11/19/news-intel-scores-dual-foundry-wins-microsoft-named-first-emib-customer-tan-says-18a-secures-first-external-deal/"
+  },
+  {
+   "id": "val",
+   "name": "估值",
+   "question": "现价押注的是哪一档 ROE，和角度二的判断对得上吗",
+   "status": "警惕",
+   "judgment": "现价隐含长期 ROE 约 20%，对应\"完全成功\"档；当前判定为\"部分成功\"档。",
+   "basis": "隐含 ROE 由页面按现价、26Q3 每股净资产、r 10%、g 4% 计算；档位见情景表",
+   "updated": "26Q3",
+   "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm"
+  }
+ ],
+ "items": [
+  {
+   "id": "c1",
+   "angle": "cash",
+   "topic": "PC 市场",
+   "date": "2026-10-29",
+   "kind": "管理层",
+   "text": "管理层预计 PC 出货量 2026 年下降约 12%、2027 年约 10%；Q4 CCPG 收入环比下降超过 20%。",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/",
+   "secondhand": false
+  },
+  {
+   "id": "c2",
+   "angle": "cash",
+   "topic": "PC 市场",
+   "date": "2026-10-29",
+   "kind": "财报",
+   "text": "CFO 称 PC 放缓至少持续到 2027 年上半年。",
+   "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm",
+   "secondhand": false
+  },
+  {
+   "id": "c3",
+   "angle": "cash",
+   "topic": "DCAI 供需与定价",
+   "date": "2026-10-29",
+   "kind": "管理层",
+   "text": "管理层称 CPU 需求强劲，当前优先事项是释放供给；行业供给紧张预计持续整个 2027 年并延续到 2028 年。",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/",
+   "secondhand": false
+  },
+  {
+   "id": "c4",
+   "angle": "cash",
+   "topic": "资本开支指引",
+   "date": "2026-01-22",
+   "kind": "管理层",
+   "text": "1 月指引：2026 年资本开支持平或略降。",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/01/23/intel-intc-q4-2025-earnings-call-transcript/",
+   "secondhand": false
+  },
+  {
+   "id": "c5",
+   "angle": "cash",
+   "topic": "资本开支指引",
+   "date": "2026-07-23",
+   "kind": "管理层",
+   "text": "7 月上调：2026 年资本开支超过 200 亿美元，2027 年显著高于 2026 年。",
+   "source": "https://stockanalysis.com/stocks/intc/transcripts/653928-q2-2026/",
+   "secondhand": false
+  },
+  {
+   "id": "c6",
+   "angle": "cash",
+   "topic": "资本开支指引",
+   "date": "2026-10-29",
+   "kind": "管理层",
+   "text": "10 月：2026 年总资本开支约 200 亿美元，2027 年大幅增加；2027 年大概率没有正自由现金流。",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/",
+   "secondhand": false
+  },
+  {
+   "id": "c7",
+   "angle": "cash",
+   "topic": "融资动作",
+   "date": "2026-04-08",
+   "kind": "财报",
+   "text": "以 142 亿美元回购 Apollo 持有的 Fab 34（爱尔兰）合资公司 49% 股权，资金来自自有现金和 65 亿美元过桥贷款。",
+   "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000072/intc-20260408.htm",
+   "secondhand": false
+  },
+  {
+   "id": "c8",
+   "angle": "cash",
+   "topic": "融资动作",
+   "date": "2026-04-30",
+   "kind": "财报",
+   "text": "发行 65 亿美元优先票据。",
+   "source": "https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782d8k.htm",
+   "secondhand": false
+  },
+  {
+   "id": "c9",
+   "angle": "cash",
+   "topic": "融资动作",
+   "date": "2026-08-10",
+   "kind": "财报",
+   "text": "公开增发普通股，定价每股 95 美元；10-Q 披露净募资 226 亿美元。",
+   "source": "https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670dex992.htm",
+   "secondhand": false
+  },
+  {
+   "id": "c10",
+   "angle": "cash",
+   "topic": "融资动作",
+   "date": "2026-10-29",
+   "kind": "管理层",
+   "text": "期末现金及短期投资约 540 亿美元，循环信贷额度 150 亿美元；管理层称 2027 年继续去杠杆。",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/",
+   "secondhand": false
+  },
+  {
+   "id": "c11",
+   "angle": "cash",
+   "topic": "成本",
+   "date": "2026-10-29",
+   "kind": "管理层",
+   "text": "以色列 Fab 28 事故对 Q4 收入影响约 3 亿美元（几乎全部为 10nm 服务器产品），2027 年 Q1 可能类似。",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/",
+   "secondhand": false
+  },
+  {
+   "id": "f1",
+   "angle": "foundry",
+   "topic": "良率",
+   "date": "2026-11-18",
+   "kind": "第三方",
+   "text": "报道称陈立武表示 18A 良率约 70%（未说明统计口径）。",
+   "source": "https://www.tomshardware.com/tech-industry/semiconductors/intel-18a-yields-hit-70-percent-as-company-signs-microsoft-as-emib-customer-the-first-company-to-publicly-commit-to-intels-new-packaging-technology",
+   "secondhand": true
+  },
+  {
+   "id": "f2",
+   "angle": "foundry",
+   "topic": "节点进度",
+   "date": "2026-10-29",
+   "kind": "管理层",
+   "text": "18A 成本自 Q1 以来下降约 40%。",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/",
+   "secondhand": false
+  },
+  {
+   "id": "f3",
+   "angle": "foundry",
+   "topic": "节点进度",
+   "date": "2026-10-29",
+   "kind": "财报",
+   "text": "10 月发布 14A 0.9 PDK；管理层预计 2027 年 Q1 发布 1.0 PDK，2028 年量产。",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/",
+   "secondhand": false
+  },
+  {
+   "id": "f4",
+   "angle": "foundry",
+   "topic": "资本开支纪律",
+   "date": "2026-01-22",
+   "kind": "管理层",
+   "text": "CFO 称 14A 的产能投入取决于代工客户。",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/01/23/intel-intc-q4-2025-earnings-call-transcript/",
+   "secondhand": false
+  },
+  {
+   "id": "f5",
+   "angle": "foundry",
+   "topic": "资本开支纪律",
+   "date": "2026-10-29",
+   "kind": "管理层",
+   "text": "CFO 重申：对回报没有把握就不投入资本。",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/",
+   "secondhand": false
+  },
+  {
+   "id": "f6",
+   "angle": "foundry",
+   "topic": "外部代工收入表述",
+   "date": "2026-10-29",
+   "kind": "财报",
+   "text": "10-Q：Foundry 外部收入 Q1 1.74 亿、Q2 2.93 亿、Q3 4.11 亿美元；Q3 增长主要来自一项一次性代工合同。",
+   "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm",
+   "secondhand": false
+  },
+  {
+   "id": "v1",
+   "angle": "val",
+   "topic": "影响净资产的事件",
+   "date": "2026-03-28",
+   "kind": "财报",
+   "text": "Q1 计提商誉减值（Mobileye 报告单元），期末商誉由 239 亿降至 205 亿美元。",
+   "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000079/intc-20260328.htm",
+   "secondhand": false
+  },
+  {
+   "id": "v2",
+   "angle": "val",
+   "topic": "影响净资产的事件",
+   "date": "2026-09-26",
+   "kind": "财报",
+   "text": "为美国政府托管的股份按公允价值计量，前三季累计损失 126 亿美元（非现金），计入归母权益变动。",
+   "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm",
+   "secondhand": false
+  },
+  {
+   "id": "v3",
+   "angle": "val",
+   "topic": "影响净资产的事件",
+   "date": "2026-08-12",
+   "kind": "财报",
+   "text": "8 月公开增发增加归母权益约 226 亿美元。",
+   "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm",
+   "secondhand": false
+  },
+  {
+   "id": "v4",
+   "angle": "val",
+   "topic": "影响净资产的事件",
+   "date": "2026-11-13",
+   "kind": "第三方",
+   "text": "Q3 财报后有股东提起证券集体诉讼（据律所公告）。",
+   "source": "https://www.financialcontent.com/article/bizwire-2026-11-16-securities-class-action-filed-against-intel-corporation-intc-investors-encouraged-to-contact-kirby-mcinerney-llp",
+   "secondhand": true
+  }
+ ],
+ "customers": [
+  {
+   "id": "k1",
+   "name": "匿名客户",
+   "type": "晶圆代工",
+   "tech": "18A-P",
+   "status": "已确认（匿名）",
+   "date": "2026-11",
+   "note": "11/18 陈立武宣布签下首个 18A 外部客户，规模未披露",
+   "source": "https://www.cnbc.com/2026/11/18/intel-first-18a-foundry-customer.html"
+  },
+  {
+   "id": "k2",
+   "name": "Microsoft",
+   "type": "先进封装",
+   "tech": "EMIB",
+   "status": "已确认",
+   "date": "2026-11",
+   "note": "首个公开宣布采用 EMIB 的客户",
+   "source": "https://www.trendforce.com/news/2026/11/19/news-intel-scores-dual-foundry-wins-microsoft-named-first-emib-customer-tan-says-18a-secures-first-external-deal/"
+  },
+  {
+   "id": "k3",
+   "name": "Fortinet",
+   "type": "晶圆代工",
+   "tech": "Intel 4",
+   "status": "已确认",
+   "date": "2026-07",
+   "note": "下一代安全处理器 SP6",
+   "source": "https://www.cnbc.com/2026/07/21/intel-foundry-lands-fortinet-as-first-customer-for-security-chips.html"
+  },
+  {
+   "id": "k4",
+   "name": "Apple",
+   "type": "晶圆代工",
+   "tech": "18A-P",
+   "status": "报道",
+   "date": "2026-06",
+   "note": "特朗普发帖称苹果同意与英特尔合作；节点与订单两家公司均未单独确认",
+   "source": "https://appleinsider.com/articles/26/06/18/trump-confirms-that-apple-will-buy-chips-made-by-intel"
+  },
+  {
+   "id": "k5",
+   "name": "Tesla",
+   "type": "晶圆代工",
+   "tech": "—",
+   "status": "报道",
+   "date": "2026-12",
+   "note": "曾讨论作为自建晶圆厂延误时的备用方案",
+   "source": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/"
+  }
+ ],
+ "milestones": [
+  {
+   "id": "m1",
+   "name": "两个季度内宣布先进封装客户",
+   "target": "2026H2",
+   "status": "已完成",
+   "note": "Microsoft（EMIB）",
+   "source": "https://www.trendforce.com/news/2026/11/19/news-intel-scores-dual-foundry-wins-microsoft-named-first-emib-customer-tan-says-18a-secures-first-external-deal/"
+  },
+  {
+   "id": "m2",
+   "name": "18A / 18A-P 外部客户",
+   "target": "—",
+   "status": "进行中",
+   "note": "一家，匿名，规模未披露",
+   "source": "https://www.cnbc.com/2026/11/18/intel-first-18a-foundry-customer.html"
+  },
+  {
+   "id": "m3",
+   "name": "14A 外部客户承诺",
+   "target": "2026H2–2027H1",
+   "status": "进行中",
+   "note": "管理层称客户从 2026 下半年起做供应商决定；尚无确认",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/01/23/intel-intc-q4-2025-earnings-call-transcript/"
+  },
+  {
+   "id": "m4",
+   "name": "14A 0.9 PDK",
+   "target": "—",
+   "status": "已完成",
+   "note": "2026 年 10 月发布",
+   "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm"
+  },
+  {
+   "id": "m5",
+   "name": "14A 1.0 PDK",
+   "target": "2027Q1",
+   "status": "未到期",
+   "note": "",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "id": "m6",
+   "name": "14A 首个产品 / 量产",
+   "target": "2027 / 2028",
+   "status": "未到期",
+   "note": "",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/"
+  }
+ ]
+}

@@ -285,6 +285,7 @@ function showPage(id) {
     if (el) el.hidden = !on;
   });
   if (id === 'tencent' && window.txShown) window.txShown();
+  if (id === 'intc' && window.inShown) window.inShown();
 }
 function showTab(id) {
   document.querySelectorAll('.subtab').forEach((b) => {
@@ -322,6 +323,7 @@ function buildNav(companies) {
   const h = location.hash.slice(1);
   if (['pdd-profile', 'pdd-track', 'pdd-change'].includes(h)) { showPage('pdd'); showTab(h); }
   else if (h === 'tencent' || h.startsWith('tx-')) showPage('tencent');
+  else if (h === 'intc' || h.startsWith('in-')) showPage('intc');
   else showPage(h === 'overview' || h === 'investors' ? h : 'pdd');
 }
 

@@ -82,3 +82,26 @@ td.ell{max-width:16em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 td.lvp{padding-left:8px}
 #t-tx-people td:nth-child(3){min-width:10em}
 #t-tx-people td:nth-child(4),#t-tx-people td:nth-child(5){min-width:16em}
+
+/* 英特尔 */
+a.src{color:inherit}
+.status{font-weight:600}
+.status.mid{color:var(--muted)}
+.judge{margin:2px 0 4px}
+.anglehead{border-width:0 0 1px;border-color:var(--muted);border-radius:0;padding:12px 0 4px}
+#in-over .fblock{flex-basis:260px;font:inherit;color:inherit}
+#in-over .big{font-size:16px}
+[id^="in-qual-"] h4{margin:8px 0 2px;font-size:13px}
+.logrow.fresh{background:var(--hl);box-shadow:inset 3px 0 0 var(--muted);padding-left:6px}
+.logrow .tagx{margin-right:4px}
+.opt[disabled]{opacity:.5;cursor:default}
+.opts>.lab{min-width:6.5em;padding-top:3px}
+td.wraptext{white-space:normal;text-align:left;min-width:12em}
+tr.curtier td{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg)}
+tr.curtier td:first-child{border-left:1px solid var(--fg)}
+tr.curtier td:last-child{border-right:1px solid var(--fg)}
+input.prob{width:4.5em;font:inherit;font-family:var(--mono);color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:4px;text-align:right}
+.chart.pos{min-height:112px}
+#t-in-people td:nth-child(3),#t-in-people td:nth-child(4),#t-in-people td:nth-child(5){min-width:14em}
+#t-in-hold td:nth-child(7){min-width:14em}
+#t-in-cust td:nth-child(6),#t-in-event td:nth-child(4),#t-in-event td:nth-child(5),#t-in-qa td:nth-child(2),#t-in-qa td:nth-child(3){min-width:14em}

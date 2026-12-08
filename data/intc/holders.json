@@ -1,0 +1,52 @@
+[
+ {
+  "name": "美国政府（商务部）",
+  "shares": 433323000,
+  "pct": 0.084,
+  "asof": "2026-03-20",
+  "type": "战略",
+  "entry": "2025-08-22 · $20.47",
+  "note": "含托管待释放的 1.49 亿股；另持 5 年期认股权证",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000061/proxy2026.htm"
+ },
+ {
+  "name": "Vanguard Capital Management",
+  "shares": 327519392,
+  "pct": 0.0652,
+  "asof": "2026-03-31",
+  "type": "机构",
+  "entry": null,
+  "note": "13G；原 Vanguard Group 因内部重组改由此主体申报",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000210011926000597/primary_doc.xml"
+ },
+ {
+  "name": "BlackRock",
+  "shares": 341067967,
+  "pct": 0.068,
+  "asof": "2024-01（13G/A）",
+  "type": "机构",
+  "entry": null,
+  "note": "DEF 14A 引用的最近一次申报，日期较早",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000061/proxy2026.htm"
+ },
+ {
+  "name": "Nvidia",
+  "shares": 214776632,
+  "pct": null,
+  "asof": "2025-12-26 交割",
+  "type": "战略",
+  "entry": "2025-09-15 签约 · $23.28",
+  "note": "低于 5%",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000155/intc-20250915.htm"
+ },
+ {
+  "name": "软银集团",
+  "shares": 86956522,
+  "pct": null,
+  "asof": "2025-09-26 交割",
+  "type": "战略",
+  "entry": "2025-08-18 签约 · $23.00",
+  "note": "低于 5%",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000126/intc-20250818.htm"
+ }
+]

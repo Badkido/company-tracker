@@ -3,6 +3,7 @@ __pycache__/
 data/pdd/pending/
 data/pdd/pr_body.md
 data/pdd/extract_report.txt
+data/intc/extract_report.txt
 .claude/
 scripts/.cache_tencent/
 

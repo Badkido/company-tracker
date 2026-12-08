@@ -3,3 +3,4 @@ beautifulsoup4
 yfinance
 anthropic
 pypdf
+pandas_market_calendars

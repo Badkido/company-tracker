@@ -1,0 +1,105 @@
+{
+ "r_options": [
+  0.09,
+  0.1,
+  0.11,
+  0.12
+ ],
+ "r_default": 0.1,
+ "g_options": [
+  0,
+  0.02,
+  0.04
+ ],
+ "g_default": 0.04,
+ "n_options": [
+  null,
+  10,
+  20
+ ],
+ "n_default": null,
+ "bv_basis_options": [
+  "book",
+  "tangible"
+ ],
+ "bv_basis_default": "book",
+ "cip_disc_options": [
+  0,
+  0.1,
+  0.2,
+  0.3
+ ],
+ "cip_disc_default": 0,
+ "tsmc_roe_ref": 0.28,
+ "tsmc_roe_note": "TSMC 长期目标为穿越周期'20% 后半段'，取 28% 作上限参考",
+ "tsmc_roe_q": [],
+ "roe_tiers": [
+  {
+   "id": "fail",
+   "name": "Foundry 失败",
+   "roe": 0.11,
+   "prob": 0.3,
+   "desc": "带自有晶圆厂的设计公司，接近一般重资产半导体"
+  },
+  {
+   "id": "partial",
+   "name": "部分成功",
+   "roe": 0.14,
+   "prob": 0.5,
+   "desc": "可信的第二家先进制程供应商，约 TSMC 的一半"
+  },
+  {
+   "id": "success",
+   "name": "完全成功",
+   "roe": 0.2,
+   "prob": 0.2,
+   "desc": "回到 Intel 鼎盛期水平，约 TSMC 的七成"
+  }
+ ],
+ "foundry_tier": "partial",
+ "rev_levels_mn": [
+  64000,
+  80000,
+  100000
+ ],
+ "ref_2021": {
+  "rev": 79024,
+  "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json（FY2021 10-K）",
+  "ni": 19868,
+  "roe": 0.2252
+ },
+ "cfo_threshold_mn": 25000,
+ "mbly_shares_held_mn": 647.768015,
+ "mbly_shares_source": "Mobileye 10-Q（26Q3）：Intel 持有全部 Class B 597,768,015 股及 Class A 5,000 万股 https://www.sec.gov/Archives/edgar/data/1910139/000110465926120226/mbly-20260926x10q.htm",
+ "price_ticker": "INTC",
+ "mbly_ticker": "MBLY",
+ "calendar": [
+  {
+   "date": "2027-01",
+   "event": "Q4 2026 财报：毛利率、2027 年资本开支指引",
+   "angle": [
+    "cash",
+    "val"
+   ]
+  },
+  {
+   "date": "2027-01",
+   "event": "CES：Nova Lake 细节",
+   "angle": [
+    "cash"
+   ]
+  },
+  {
+   "date": "2027Q1",
+   "event": "14A 1.0 PDK",
+   "angle": [
+    "foundry"
+   ]
+  }
+ ],
+ "market_view": "市场主流'持有'。多头看服务器 CPU 供不应求、可能持续到 2028 年；空头看 PC 下滑、Fab 28 事故和 2027 年负自由现金流，并认为估值已透支。代工被看作尚未证明的期权，需要具名 14A 客户才会重新定价。",
+ "qual": {
+  "model": "",
+  "prompt_version": "intc-v1"
+ }
+}
