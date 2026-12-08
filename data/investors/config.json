@@ -2,10 +2,12 @@
  "_note": "CIK 已按 EDGAR 申报主体名称核对（2026-12-08）。Pershing 自 26Q2 起由母公司 Pershing Square Inc. 申报；25Q2–26Q1 母公司与子公司分别申报不同的持仓，同一季度的多个主体相加。",
  "quarters": 8,
  "investors": [
-  {"id": "berkshire", "name": "Berkshire Hathaway", "alias": "伯克希尔", "ciks": ["0001067983"]},
+  {"id": "berkshire", "name": "Berkshire Hathaway", "alias": "伯克希尔", "ciks": ["0001067983"],
+   "note": "2026 年起 CEO 为 Greg Abel，变动不能都视为巴菲特本人的决定。"},
   {"id": "pershing", "name": "Pershing Square", "alias": "Ackman", "ciks": ["0002026053", "0001336528"],
    "exclude_cusips": ["71531U102"], "note": "26Q2 起由上市母公司 Pershing Square Inc. 申报。申报里的母公司自家股票已剔除，占比按其余持仓计算。"},
-  {"id": "pabrai", "name": "Dalal Street", "alias": "Pabrai", "ciks": ["0001549575"]},
+  {"id": "pabrai", "name": "Dalal Street", "alias": "Pabrai", "ciks": ["0001549575"],
+   "note": "13F 只覆盖美股，Pabrai 的大量仓位在美国以外，见下方非美股清单。"},
   {"id": "himalaya", "name": "Himalaya Capital", "alias": "李录", "ciks": ["0001709323"]},
   {"id": "hh", "name": "H&H International", "alias": "段永平", "ciks": ["0001759760"]}
  ]
