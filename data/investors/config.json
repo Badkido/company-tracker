@@ -1,6 +1,7 @@
 {
  "_note": "CIK 已按 EDGAR 申报主体名称核对（2026-12-08）。Pershing 自 26Q2 起由母公司 Pershing Square Inc. 申报；25Q2–26Q1 母公司与子公司分别申报不同的持仓，同一季度的多个主体相加。",
  "quarters": 8,
+ "hk_stock_names": {"09992": "泡泡玛特", "01658": "邮储银行 H 股", "01211": "比亚迪 H 股", "01766": "中国中车 H 股"},
  "splits": [
   {"cusip": "11271J107", "period": "2025-12-31", "factor": 1.5, "_note": "Brookfield Corp 3 拆 2，2025-10-09，https://bn.brookfield.com/press-releases/brookfield-corporation-announces-completion-three-two-stock-split"}
  ],
@@ -11,7 +12,9 @@
    "exclude_cusips": ["71531U102"], "note": "26Q2 起由上市母公司 Pershing Square Inc. 申报。申报里的母公司自家股票已剔除，占比按其余持仓计算。"},
   {"id": "pabrai", "name": "Dalal Street", "alias": "Pabrai", "ciks": ["0001549575"],
    "note": "13F 只覆盖美股，Pabrai 的大量仓位在美国以外，见下方非美股清单。"},
-  {"id": "himalaya", "name": "Himalaya Capital", "alias": "李录", "ciks": ["0001709323"]},
-  {"id": "hh", "name": "H&H International", "alias": "段永平", "ciks": ["0001759760"]}
+  {"id": "himalaya", "name": "Himalaya Capital", "alias": "李录", "ciks": ["0001709323"],
+   "hk_names": ["Li Lu"]},
+  {"id": "hh", "name": "H&H International", "alias": "段永平", "ciks": ["0001759760"],
+   "hk_names": ["Duan Yong Ping", "H&H International Investment, LLC"]}
  ]
 }
