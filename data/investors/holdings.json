@@ -5,12 +5,15 @@
    "id": "berkshire",
    "name": "Berkshire Hathaway",
    "alias": "伯克希尔",
+   "note": null,
    "quarters": [
     {
      "q": "26Q3",
      "period": "2026-09-30",
      "filed": "2026-11-16",
-     "source": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/"
+     ],
      "total": 304196581325,
      "positions": [
       {
@@ -409,7 +412,9 @@
      "q": "26Q2",
      "period": "2026-06-30",
      "filed": "2026-08-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526352200/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1067983/000119312526352200/"
+     ],
      "total": 299253556246,
      "positions": [
       {
@@ -808,7 +813,9 @@
      "q": "26Q1",
      "period": "2026-03-31",
      "filed": "2026-05-15",
-     "source": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/"
+     ],
      "total": 263095703570,
      "positions": [
       {
@@ -1402,7 +1409,9 @@
      "q": "25Q4",
      "period": "2025-12-31",
      "filed": "2026-02-17",
-     "source": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/"
+     ],
      "total": 274160086701,
      "positions": [
       {
@@ -1996,7 +2005,9 @@
      "q": "25Q3",
      "period": "2025-09-30",
      "filed": "2025-11-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525282901/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1067983/000119312525282901/"
+     ],
      "total": 267334501955,
      "positions": [
       {
@@ -2551,7 +2562,9 @@
      "q": "25Q2",
      "period": "2025-06-30",
      "filed": "2025-08-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1067983/000095012325008343/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1067983/000095012325008343/"
+     ],
      "total": 257521776925,
      "positions": [
       {
@@ -3106,7 +3119,9 @@
      "q": "25Q1",
      "period": "2025-03-31",
      "filed": "2025-08-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1067983/000095012325008361/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1067983/000095012325008361/"
+     ],
      "total": 259807694872,
      "positions": [
       {
@@ -3648,7 +3663,9 @@
      "q": "24Q4",
      "period": "2024-12-31",
      "filed": "2025-02-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1067983/000095012325002701/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1067983/000095012325002701/"
+     ],
      "total": 267175474249,
      "positions": [
       {
@@ -4192,27 +4209,17 @@
    "id": "pershing",
    "name": "Pershing Square",
    "alias": "Ackman",
+   "note": "26Q2 起由上市母公司 Pershing Square Inc. 申报。申报里的母公司自家股票已剔除，占比按其余持仓计算。",
    "quarters": [
     {
      "q": "26Q3",
      "period": "2026-09-30",
      "filed": "2026-11-16",
-     "source": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/",
-     "total": 30796550126,
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/"
+     ],
+     "total": 20487384364,
      "positions": [
-      {
-       "cusip": "71531U102",
-       "name": "PERSHING SQUARE INC",
-       "cls": "COM",
-       "put_call": null,
-       "shares": 184289699,
-       "value": 10309165762,
-       "weight": 0.3348,
-       "prev_shares": 184289699,
-       "chg": 0.0,
-       "split": null,
-       "action": "hold"
-      },
       {
        "cusip": "90353T100",
        "name": "UBER TECHNOLOGIES INC",
@@ -4220,7 +4227,7 @@
        "put_call": null,
        "shares": 34268279,
        "value": 2347719794,
-       "weight": 0.0762,
+       "weight": 0.1146,
        "prev_shares": 34326200,
        "chg": -0.0017,
        "split": null,
@@ -4233,7 +4240,7 @@
        "put_call": null,
        "shares": 8505779,
        "value": 2119214838,
-       "weight": 0.0688,
+       "weight": 0.1034,
        "prev_shares": 8563857,
        "chg": -0.0068,
        "split": null,
@@ -4246,7 +4253,7 @@
        "put_call": null,
        "shares": 4064779,
        "value": 2084825149,
-       "weight": 0.0677,
+       "weight": 0.1018,
        "prev_shares": 6206730,
        "chg": -0.3451,
        "split": null,
@@ -4259,7 +4266,7 @@
        "put_call": null,
        "shares": 2833299,
        "value": 2054651769,
-       "weight": 0.0667,
+       "weight": 0.1003,
        "prev_shares": 3196062,
        "chg": -0.1135,
        "split": null,
@@ -4272,7 +4279,7 @@
        "put_call": null,
        "shares": 27852064,
        "value": 2050468952,
-       "weight": 0.0666,
+       "weight": 0.1001,
        "prev_shares": 27852064,
        "chg": 0.0,
        "split": null,
@@ -4285,7 +4292,7 @@
        "put_call": null,
        "shares": 51331099,
        "value": 1871531870,
-       "weight": 0.0608,
+       "weight": 0.0914,
        "prev_shares": 57481047,
        "chg": -0.107,
        "split": null,
@@ -4298,7 +4305,7 @@
        "put_call": null,
        "shares": 22007079,
        "value": 1564263175,
-       "weight": 0.0508,
+       "weight": 0.0764,
        "prev_shares": 25821284,
        "chg": -0.1477,
        "split": null,
@@ -4311,7 +4318,7 @@
        "put_call": null,
        "shares": 15412744,
        "value": 1072418728,
-       "weight": 0.0348,
+       "weight": 0.0523,
        "prev_shares": 13081465,
        "chg": 0.1782,
        "split": null,
@@ -4324,7 +4331,7 @@
        "put_call": null,
        "shares": 1888419,
        "value": 1041406426,
-       "weight": 0.0338,
+       "weight": 0.0508,
        "prev_shares": 2124646,
        "chg": -0.1112,
        "split": null,
@@ -4337,7 +4344,7 @@
        "put_call": null,
        "shares": 2870720,
        "value": 1031535818,
-       "weight": 0.0335,
+       "weight": 0.0503,
        "prev_shares": 3270470,
        "chg": -0.1222,
        "split": null,
@@ -4350,7 +4357,7 @@
        "put_call": null,
        "shares": 2593155,
        "value": 1022921853,
-       "weight": 0.0332,
+       "weight": 0.0499,
        "prev_shares": 2593155,
        "chg": 0.0,
        "split": null,
@@ -4363,7 +4370,7 @@
        "put_call": null,
        "shares": 6635899,
        "value": 1008855725,
-       "weight": 0.0328,
+       "weight": 0.0492,
        "prev_shares": 0,
        "chg": null,
        "split": null,
@@ -4376,7 +4383,7 @@
        "put_call": null,
        "shares": 14736308,
        "value": 954175943,
-       "weight": 0.031,
+       "weight": 0.0466,
        "prev_shares": 0,
        "chg": null,
        "split": null,
@@ -4389,7 +4396,7 @@
        "put_call": null,
        "shares": 4000000,
        "value": 148400000,
-       "weight": 0.0048,
+       "weight": 0.0072,
        "prev_shares": 4000000,
        "chg": 0.0,
        "split": null,
@@ -4402,7 +4409,7 @@
        "put_call": null,
        "shares": 5023780,
        "value": 114994324,
-       "weight": 0.0037,
+       "weight": 0.0056,
        "prev_shares": 5023780,
        "chg": 0.0,
        "split": null,
@@ -4427,22 +4434,11 @@
      "q": "26Q2",
      "period": "2026-06-30",
      "filed": "2026-11-16",
-     "source": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005426/",
-     "total": 25521452281,
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005426/"
+     ],
+     "total": 19465692772,
      "positions": [
-      {
-       "cusip": "71531U102",
-       "name": "Pershing Square Inc.",
-       "cls": "COM",
-       "put_call": null,
-       "shares": 184289699,
-       "value": 6055759509,
-       "weight": 0.2373,
-       "prev_shares": 0,
-       "chg": null,
-       "split": null,
-       "action": "new"
-      },
       {
        "cusip": "90353T100",
        "name": "UBER TECHNOLOGIES INC",
@@ -4450,11 +4446,11 @@
        "put_call": null,
        "shares": 34326200,
        "value": 2476978592,
-       "weight": 0.0971,
-       "prev_shares": 0,
-       "chg": null,
+       "weight": 0.1272,
+       "prev_shares": 29958771,
+       "chg": 0.1458,
        "split": null,
-       "action": "new"
+       "action": "add"
       },
       {
        "cusip": "11271J107",
@@ -4463,11 +4459,11 @@
        "put_call": null,
        "shares": 57481047,
        "value": 2448117792,
-       "weight": 0.0959,
-       "prev_shares": 0,
-       "chg": null,
+       "weight": 0.1258,
+       "prev_shares": 59697208,
+       "chg": -0.0371,
        "split": null,
-       "action": "new"
+       "action": "trim"
       },
       {
        "cusip": "594918104",
@@ -4476,11 +4472,11 @@
        "put_call": null,
        "shares": 6206730,
        "value": 2315234425,
-       "weight": 0.0907,
-       "prev_shares": 0,
-       "chg": null,
+       "weight": 0.1189,
+       "prev_shares": 5654078,
+       "chg": 0.0977,
        "split": null,
-       "action": "new"
+       "action": "add"
       },
       {
        "cusip": "023135106",
@@ -4489,11 +4485,11 @@
        "put_call": null,
        "shares": 8563857,
        "value": 2041109677,
-       "weight": 0.08,
-       "prev_shares": 0,
-       "chg": null,
+       "weight": 0.1049,
+       "prev_shares": 11451981,
+       "chg": -0.2522,
        "split": null,
-       "action": "new"
+       "action": "trim"
       },
       {
        "cusip": "44267T102",
@@ -4502,11 +4498,11 @@
        "put_call": null,
        "shares": 27852064,
        "value": 1991144055,
-       "weight": 0.078,
-       "prev_shares": 9000000,
-       "chg": 2.0947,
+       "weight": 0.1023,
+       "prev_shares": 27852064,
+       "chg": 0.0,
        "split": null,
-       "action": "add"
+       "action": "hold"
       },
       {
        "cusip": "76131D103",
@@ -4515,11 +4511,11 @@
        "put_call": null,
        "shares": 25821284,
        "value": 1872301303,
-       "weight": 0.0734,
-       "prev_shares": 0,
-       "chg": null,
+       "weight": 0.0962,
+       "prev_shares": 22645483,
+       "chg": 0.1402,
        "split": null,
-       "action": "new"
+       "action": "add"
       },
       {
        "cusip": "30303M102",
@@ -4528,11 +4524,11 @@
        "put_call": null,
        "shares": 3196062,
        "value": 1800309764,
-       "weight": 0.0705,
-       "prev_shares": 0,
-       "chg": null,
+       "weight": 0.0925,
+       "prev_shares": 2660861,
+       "chg": 0.2011,
        "split": null,
-       "action": "new"
+       "action": "add"
       },
       {
        "cusip": "92826C839",
@@ -4541,7 +4537,7 @@
        "put_call": null,
        "shares": 3270470,
        "value": 1122065552,
-       "weight": 0.044,
+       "weight": 0.0576,
        "prev_shares": 0,
        "chg": null,
        "split": null,
@@ -4554,7 +4550,7 @@
        "put_call": null,
        "shares": 2124646,
        "value": 1091218186,
-       "weight": 0.0428,
+       "weight": 0.0561,
        "prev_shares": 0,
        "chg": null,
        "split": null,
@@ -4567,7 +4563,7 @@
        "put_call": null,
        "shares": 2593155,
        "value": 1056088305,
-       "weight": 0.0414,
+       "weight": 0.0543,
        "prev_shares": 0,
        "chg": null,
        "split": null,
@@ -4580,7 +4576,7 @@
        "put_call": null,
        "shares": 13081465,
        "value": 934016601,
-       "weight": 0.0366,
+       "weight": 0.048,
        "prev_shares": 0,
        "chg": null,
        "split": null,
@@ -4593,7 +4589,7 @@
        "put_call": null,
        "shares": 4000000,
        "value": 149520000,
-       "weight": 0.0059,
+       "weight": 0.0077,
        "prev_shares": 0,
        "chg": null,
        "split": null,
@@ -4606,11 +4602,11 @@
        "put_call": null,
        "shares": 5023780,
        "value": 133632548,
-       "weight": 0.0052,
-       "prev_shares": 0,
-       "chg": null,
+       "weight": 0.0069,
+       "prev_shares": 5023780,
+       "chg": 0.0,
        "split": null,
-       "action": "new"
+       "action": "hold"
       },
       {
        "cusip": "42806J700",
@@ -4619,112 +4615,11 @@
        "put_call": null,
        "shares": 14991599,
        "value": 33955972,
-       "weight": 0.0013,
-       "prev_shares": 0,
-       "chg": null,
-       "split": null,
-       "action": "new"
-      }
-     ]
-    },
-    {
-     "q": "26Q1",
-     "period": "2026-03-31",
-     "filed": "2026-05-15",
-     "source": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126002339/",
-     "total": 569340000,
-     "positions": [
-      {
-       "cusip": "44267T102",
-       "name": "HOWARD HUGHES HOLDINGS INC",
-       "cls": "COM",
-       "put_call": null,
-       "shares": 9000000,
-       "value": 569340000,
-       "weight": 1.0,
-       "prev_shares": 9000000,
-       "chg": 0.0,
-       "split": null,
-       "action": "hold"
-      }
-     ]
-    },
-    {
-     "q": "25Q4",
-     "period": "2025-12-31",
-     "filed": "2026-02-17",
-     "source": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126001095/",
-     "total": 717930000,
-     "positions": [
-      {
-       "cusip": "44267T102",
-       "name": "HOWARD HUGHES HOLDINGS INC",
-       "cls": "COM",
-       "put_call": null,
-       "shares": 9000000,
-       "value": 717930000,
-       "weight": 1.0,
-       "prev_shares": 9000000,
-       "chg": 0.0,
-       "split": null,
-       "action": "hold"
-      }
-     ]
-    },
-    {
-     "q": "25Q3",
-     "period": "2025-09-30",
-     "filed": "2025-11-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/2026053/000117266125005115/",
-     "total": 739530000,
-     "positions": [
-      {
-       "cusip": "44267T102",
-       "name": "HOWARD HUGHES HOLDINGS INC",
-       "cls": "COM",
-       "put_call": null,
-       "shares": 9000000,
-       "value": 739530000,
-       "weight": 1.0,
-       "prev_shares": 9000000,
-       "chg": 0.0,
-       "split": null,
-       "action": "hold"
-      }
-     ]
-    },
-    {
-     "q": "25Q2",
-     "period": "2025-06-30",
-     "filed": "2025-08-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/2026053/000117266125003512/",
-     "total": 607500000,
-     "positions": [
-      {
-       "cusip": "44267T102",
-       "name": "HOWARD HUGHES HOLDINGS INC",
-       "cls": "COM",
-       "put_call": null,
-       "shares": 9000000,
-       "value": 607500000,
-       "weight": 1.0,
-       "prev_shares": 18852064,
-       "chg": -0.5226,
+       "weight": 0.0017,
+       "prev_shares": 15241127,
+       "chg": -0.0164,
        "split": null,
        "action": "trim"
-      },
-      {
-       "cusip": "02079K107",
-       "name": "ALPHABET INC",
-       "cls": "CAP STK CL C",
-       "put_call": null,
-       "shares": 0,
-       "value": 0,
-       "weight": 0.0,
-       "prev_shares": 6324031,
-       "chg": null,
-       "split": null,
-       "action": "exit"
       },
       {
        "cusip": "02079K305",
@@ -4734,36 +4629,346 @@
        "shares": 0,
        "value": 0,
        "weight": 0.0,
-       "prev_shares": 4437980,
+       "prev_shares": 32376,
        "chg": null,
        "split": null,
        "action": "exit"
       },
+      {
+       "cusip": "02079K107",
+       "name": "ALPHABET INC",
+       "cls": "CAP STK CL C",
+       "put_call": null,
+       "shares": 0,
+       "value": 0,
+       "weight": 0.0,
+       "prev_shares": 311726,
+       "chg": null,
+       "split": null,
+       "action": "exit"
+      }
+     ]
+    },
+    {
+     "q": "26Q1",
+     "period": "2026-03-31",
+     "filed": "2026-05-15",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1336528/000117266126002336/",
+      "https://www.sec.gov/Archives/edgar/data/2026053/000117266126002339/"
+     ],
+     "total": 14283639861,
+     "positions": [
       {
        "cusip": "11271J107",
        "name": "BROOKFIELD CORP",
        "cls": "CL A LTD VT SH",
        "put_call": null,
-       "shares": 0,
-       "value": 0,
-       "weight": 0.0,
-       "prev_shares": 41004657,
-       "chg": null,
+       "shares": 59697208,
+       "value": 2415946008,
+       "weight": 0.1691,
+       "prev_shares": 61403089,
+       "chg": -0.0278,
        "split": null,
-       "action": "exit"
+       "action": "trim"
       },
       {
-       "cusip": "13646K108",
-       "name": "CANADIAN PACIFIC KANSAS CITY",
+       "cusip": "023135106",
+       "name": "AMAZON COM INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 11451981,
+       "value": 2385104083,
+       "weight": 0.167,
+       "prev_shares": 9607824,
+       "chg": 0.1919,
+       "split": null,
+       "action": "add"
+      },
+      {
+       "cusip": "90353T100",
+       "name": "UBER TECHNOLOGIES INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 29958771,
+       "value": 2154934398,
+       "weight": 0.1509,
+       "prev_shares": 30207734,
+       "chg": -0.0082,
+       "split": null,
+       "action": "trim"
+      },
+      {
+       "cusip": "594918104",
+       "name": "MICROSOFT CORP",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 5654078,
+       "value": 2092970053,
+       "weight": 0.1465,
+       "prev_shares": 0,
+       "chg": null,
+       "split": null,
+       "action": "new"
+      },
+      {
+       "cusip": "44267T102",
+       "name": "HOWARD HUGHES HOLDINGS INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 27852064,
+       "value": 1761921569,
+       "weight": 0.1234,
+       "prev_shares": 27852064,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      },
+      {
+       "cusip": "76131D103",
+       "name": "RESTAURANT BRANDS INTL INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 22645483,
+       "value": 1673501194,
+       "weight": 0.1172,
+       "prev_shares": 22866773,
+       "chg": -0.0097,
+       "split": null,
+       "action": "trim"
+      },
+      {
+       "cusip": "30303M102",
+       "name": "META PLATFORMS INC",
+       "cls": "CL A",
+       "put_call": null,
+       "shares": 2660861,
+       "value": 1522358404,
+       "weight": 0.1066,
+       "prev_shares": 2673569,
+       "chg": -0.0048,
+       "split": null,
+       "action": "trim"
+      },
+      {
+       "cusip": "812215200",
+       "name": "SEAPORT ENTMT GROUP INC",
+       "cls": "COMMON STOCK",
+       "put_call": null,
+       "shares": 5023780,
+       "value": 107910794,
+       "weight": 0.0076,
+       "prev_shares": 5023780,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      },
+      {
+       "cusip": "02079K107",
+       "name": "ALPHABET INC",
+       "cls": "CAP STK CL C",
+       "put_call": null,
+       "shares": 311726,
+       "value": 89421720,
+       "weight": 0.0063,
+       "prev_shares": 6163871,
+       "chg": -0.9494,
+       "split": null,
+       "action": "trim"
+      },
+      {
+       "cusip": "42806J700",
+       "name": "HERTZ GLOBAL HLDGS INC",
+       "cls": "COM NEW",
+       "put_call": null,
+       "shares": 15241127,
+       "value": 70261595,
+       "weight": 0.0049,
+       "prev_shares": 15241127,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      },
+      {
+       "cusip": "02079K305",
+       "name": "ALPHABET INC",
+       "cls": "CAP STK CL A",
+       "put_call": null,
+       "shares": 32376,
+       "value": 9310043,
+       "weight": 0.0007,
+       "prev_shares": 678297,
+       "chg": -0.9523,
+       "split": null,
+       "action": "trim"
+      },
+      {
+       "cusip": "43300A203",
+       "name": "HILTON WORLDWIDE HLDGS INC",
        "cls": "COM",
        "put_call": null,
        "shares": 0,
        "value": 0,
        "weight": 0.0,
-       "prev_shares": 14799796,
+       "prev_shares": 3028664,
        "chg": null,
        "split": null,
        "action": "exit"
+      }
+     ]
+    },
+    {
+     "q": "25Q4",
+     "period": "2025-12-31",
+     "filed": "2026-02-17",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1336528/000117266126001091/",
+      "https://www.sec.gov/Archives/edgar/data/2026053/000117266126001095/"
+     ],
+     "total": 16244667802,
+     "positions": [
+      {
+       "cusip": "11271J107",
+       "name": "BROOKFIELD CORP",
+       "cls": "CL A LTD VT SH",
+       "put_call": null,
+       "shares": 61403089,
+       "value": 2817787754,
+       "weight": 0.1735,
+       "prev_shares": 41020231,
+       "chg": 0.4969,
+       "split": null,
+       "action": "add"
+      },
+      {
+       "cusip": "90353T100",
+       "name": "UBER TECHNOLOGIES INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 30207734,
+       "value": 2468273945,
+       "weight": 0.1519,
+       "prev_shares": 30270518,
+       "chg": -0.0021,
+       "split": null,
+       "action": "trim"
+      },
+      {
+       "cusip": "44267T102",
+       "name": "HOWARD HUGHES HOLDINGS INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 27852064,
+       "value": 2221759145,
+       "weight": 0.1368,
+       "prev_shares": 27852064,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      },
+      {
+       "cusip": "023135106",
+       "name": "AMAZON COM INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 9607824,
+       "value": 2217677936,
+       "weight": 0.1365,
+       "prev_shares": 5823316,
+       "chg": 0.6499,
+       "split": null,
+       "action": "add"
+      },
+      {
+       "cusip": "02079K107",
+       "name": "ALPHABET INC",
+       "cls": "CAP STK CL C",
+       "put_call": null,
+       "shares": 6163871,
+       "value": 1934222720,
+       "weight": 0.1191,
+       "prev_shares": 6324031,
+       "chg": -0.0253,
+       "split": null,
+       "action": "trim"
+      },
+      {
+       "cusip": "30303M102",
+       "name": "META PLATFORMS INC",
+       "cls": "CL A",
+       "put_call": null,
+       "shares": 2673569,
+       "value": 1764796161,
+       "weight": 0.1086,
+       "prev_shares": 0,
+       "chg": null,
+       "split": null,
+       "action": "new"
+      },
+      {
+       "cusip": "76131D103",
+       "name": "RESTAURANT BRANDS INTL INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 22866773,
+       "value": 1560199922,
+       "weight": 0.096,
+       "prev_shares": 22915496,
+       "chg": -0.0021,
+       "split": null,
+       "action": "trim"
+      },
+      {
+       "cusip": "43300A203",
+       "name": "HILTON WORLDWIDE HLDGS INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 3028664,
+       "value": 869983734,
+       "weight": 0.0536,
+       "prev_shares": 3030578,
+       "chg": -0.0006,
+       "split": null,
+       "action": "trim"
+      },
+      {
+       "cusip": "02079K305",
+       "name": "ALPHABET INC",
+       "cls": "CAP STK CL A",
+       "put_call": null,
+       "shares": 678297,
+       "value": 212306961,
+       "weight": 0.0131,
+       "prev_shares": 4843973,
+       "chg": -0.86,
+       "split": null,
+       "action": "trim"
+      },
+      {
+       "cusip": "812215200",
+       "name": "SEAPORT ENTMT GROUP INC",
+       "cls": "COMMON STOCK",
+       "put_call": null,
+       "shares": 5023780,
+       "value": 99320131,
+       "weight": 0.0061,
+       "prev_shares": 5023780,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      },
+      {
+       "cusip": "42806J700",
+       "name": "HERTZ GLOBAL HLDGS INC",
+       "cls": "COM NEW",
+       "put_call": null,
+       "shares": 15241127,
+       "value": 78339393,
+       "weight": 0.0048,
+       "prev_shares": 15241127,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
       },
       {
        "cusip": "169656105",
@@ -4777,68 +4982,326 @@
        "chg": null,
        "split": null,
        "action": "exit"
-      },
+      }
+     ]
+    },
+    {
+     "q": "25Q3",
+     "period": "2025-09-30",
+     "filed": "2025-11-14",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1336528/000117266125005039/",
+      "https://www.sec.gov/Archives/edgar/data/2026053/000117266125005115/"
+     ],
+     "total": 15382823767,
+     "positions": [
       {
-       "cusip": "42806J700",
-       "name": "HERTZ GLOBAL HLDGS INC",
-       "cls": "COM NEW",
-       "put_call": null,
-       "shares": 0,
-       "value": 0,
-       "weight": 0.0,
-       "prev_shares": 15000000,
-       "chg": null,
-       "split": null,
-       "action": "exit"
-      },
-      {
-       "cusip": "43300A203",
-       "name": "HILTON WORLDWIDE HLDGS INC",
+       "cusip": "90353T100",
+       "name": "UBER TECHNOLOGIES INC",
        "cls": "COM",
        "put_call": null,
-       "shares": 0,
-       "value": 0,
-       "weight": 0.0,
-       "prev_shares": 3000770,
-       "chg": null,
+       "shares": 30270518,
+       "value": 2965602648,
+       "weight": 0.1928,
+       "prev_shares": 30301161,
+       "chg": -0.001,
        "split": null,
-       "action": "exit"
+       "action": "trim"
+      },
+      {
+       "cusip": "11271J107",
+       "name": "BROOKFIELD CORP",
+       "cls": "CL A LTD VT SH",
+       "put_call": null,
+       "shares": 41020231,
+       "value": 2813167442,
+       "weight": 0.1829,
+       "prev_shares": 41160397,
+       "chg": -0.0034,
+       "split": null,
+       "action": "trim"
+      },
+      {
+       "cusip": "44267T102",
+       "name": "HOWARD HUGHES HOLDINGS INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 27852064,
+       "value": 2288604099,
+       "weight": 0.1488,
+       "prev_shares": 27852064,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      },
+      {
+       "cusip": "02079K107",
+       "name": "ALPHABET INC",
+       "cls": "CAP STK CL C",
+       "put_call": null,
+       "shares": 6324031,
+       "value": 1540217750,
+       "weight": 0.1001,
+       "prev_shares": 6324031,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
       },
       {
        "cusip": "76131D103",
        "name": "RESTAURANT BRANDS INTL INC",
        "cls": "COM",
        "put_call": null,
-       "shares": 0,
-       "value": 0,
-       "weight": 0.0,
+       "shares": 22915496,
+       "value": 1469799913,
+       "weight": 0.0955,
        "prev_shares": 23000914,
-       "chg": null,
+       "chg": -0.0037,
        "split": null,
-       "action": "exit"
+       "action": "trim"
+      },
+      {
+       "cusip": "023135106",
+       "name": "AMAZON COM INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 5823316,
+       "value": 1278625494,
+       "weight": 0.0831,
+       "prev_shares": 5823316,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      },
+      {
+       "cusip": "02079K305",
+       "name": "ALPHABET INC",
+       "cls": "CAP STK CL A",
+       "put_call": null,
+       "shares": 4843973,
+       "value": 1177569836,
+       "weight": 0.0766,
+       "prev_shares": 5362980,
+       "chg": -0.0968,
+       "split": null,
+       "action": "trim"
+      },
+      {
+       "cusip": "169656105",
+       "name": "CHIPOTLE MEXICAN GRILL INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 21541177,
+       "value": 844198727,
+       "weight": 0.0549,
+       "prev_shares": 21541177,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      },
+      {
+       "cusip": "43300A203",
+       "name": "HILTON WORLDWIDE HLDGS INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 3030578,
+       "value": 786253156,
+       "weight": 0.0511,
+       "prev_shares": 3030578,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
       },
       {
        "cusip": "812215200",
        "name": "SEAPORT ENTMT GROUP INC",
        "cls": "COMMON STOCK",
        "put_call": null,
-       "shares": 0,
-       "value": 0,
-       "weight": 0.0,
+       "shares": 5023780,
+       "value": 115145038,
+       "weight": 0.0075,
        "prev_shares": 5023780,
-       "chg": null,
+       "chg": 0.0,
        "split": null,
-       "action": "exit"
+       "action": "hold"
       },
+      {
+       "cusip": "42806J700",
+       "name": "HERTZ GLOBAL HLDGS INC",
+       "cls": "COM NEW",
+       "put_call": null,
+       "shares": 15241127,
+       "value": 103639664,
+       "weight": 0.0067,
+       "prev_shares": 15241127,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      }
+     ]
+    },
+    {
+     "q": "25Q2",
+     "period": "2025-06-30",
+     "filed": "2025-08-14",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1336528/000117266125003509/",
+      "https://www.sec.gov/Archives/edgar/data/2026053/000117266125003512/"
+     ],
+     "total": 14336620533,
+     "positions": [
       {
        "cusip": "90353T100",
        "name": "UBER TECHNOLOGIES INC",
        "cls": "COM",
        "put_call": null,
+       "shares": 30301161,
+       "value": 2827098321,
+       "weight": 0.1972,
+       "prev_shares": 30301161,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      },
+      {
+       "cusip": "11271J107",
+       "name": "BROOKFIELD CORP",
+       "cls": "CL A LTD VT SH",
+       "put_call": null,
+       "shares": 41160397,
+       "value": 2545770554,
+       "weight": 0.1776,
+       "prev_shares": 41004657,
+       "chg": 0.0038,
+       "split": null,
+       "action": "add"
+      },
+      {
+       "cusip": "44267T102",
+       "name": "HOWARD HUGHES HOLDINGS INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 27852064,
+       "value": 1880014320,
+       "weight": 0.1311,
+       "prev_shares": 18852064,
+       "chg": 0.4774,
+       "split": null,
+       "action": "add"
+      },
+      {
+       "cusip": "76131D103",
+       "name": "RESTAURANT BRANDS INTL INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 23000914,
+       "value": 1524730589,
+       "weight": 0.1064,
+       "prev_shares": 23000914,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      },
+      {
+       "cusip": "023135106",
+       "name": "AMAZON COM INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 5823316,
+       "value": 1277577297,
+       "weight": 0.0891,
+       "prev_shares": 0,
+       "chg": null,
+       "split": null,
+       "action": "new"
+      },
+      {
+       "cusip": "169656105",
+       "name": "CHIPOTLE MEXICAN GRILL INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 21541177,
+       "value": 1209537089,
+       "weight": 0.0844,
+       "prev_shares": 21541177,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      },
+      {
+       "cusip": "02079K107",
+       "name": "ALPHABET INC",
+       "cls": "CAP STK CL C",
+       "put_call": null,
+       "shares": 6324031,
+       "value": 1121819859,
+       "weight": 0.0782,
+       "prev_shares": 6324031,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      },
+      {
+       "cusip": "02079K305",
+       "name": "ALPHABET INC",
+       "cls": "CAP STK CL A",
+       "put_call": null,
+       "shares": 5362980,
+       "value": 945117965,
+       "weight": 0.0659,
+       "prev_shares": 4437980,
+       "chg": 0.2084,
+       "split": null,
+       "action": "add"
+      },
+      {
+       "cusip": "43300A203",
+       "name": "HILTON WORLDWIDE HLDGS INC",
+       "cls": "COM",
+       "put_call": null,
+       "shares": 3030578,
+       "value": 807164145,
+       "weight": 0.0563,
+       "prev_shares": 3000770,
+       "chg": 0.0099,
+       "split": null,
+       "action": "add"
+      },
+      {
+       "cusip": "42806J700",
+       "name": "HERTZ GLOBAL HLDGS INC",
+       "cls": "COM NEW",
+       "put_call": null,
+       "shares": 15241127,
+       "value": 104096897,
+       "weight": 0.0073,
+       "prev_shares": 15000000,
+       "chg": 0.0161,
+       "split": null,
+       "action": "add"
+      },
+      {
+       "cusip": "812215200",
+       "name": "SEAPORT ENTMT GROUP INC",
+       "cls": "COMMON STOCK",
+       "put_call": null,
+       "shares": 5023780,
+       "value": 93693497,
+       "weight": 0.0065,
+       "prev_shares": 5023780,
+       "chg": 0.0,
+       "split": null,
+       "action": "hold"
+      },
+      {
+       "cusip": "13646K108",
+       "name": "CANADIAN PACIFIC KANSAS CITY",
+       "cls": "COM",
+       "put_call": null,
        "shares": 0,
        "value": 0,
        "weight": 0.0,
-       "prev_shares": 30301161,
+       "prev_shares": 14799796,
        "chg": null,
        "split": null,
        "action": "exit"
@@ -4849,7 +5312,9 @@
      "q": "25Q1",
      "period": "2025-03-31",
      "filed": "2025-05-15",
-     "source": "https://www.sec.gov/Archives/edgar/data/1336528/000117266125002315/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1336528/000117266125002315/"
+     ],
      "total": 11930893008,
      "positions": [
       {
@@ -5014,7 +5479,9 @@
      "q": "24Q4",
      "period": "2024-12-31",
      "filed": "2025-04-16",
-     "source": "https://www.sec.gov/Archives/edgar/data/1336528/000117266125001497/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1336528/000117266125001497/"
+     ],
      "total": 12661093451,
      "positions": [
       {
@@ -5181,12 +5648,15 @@
    "id": "pabrai",
    "name": "Dalal Street",
    "alias": "Pabrai",
+   "note": null,
    "quarters": [
     {
      "q": "26Q3",
      "period": "2026-09-30",
      "filed": "2026-11-13",
-     "source": "https://www.sec.gov/Archives/edgar/data/1549575/000154957526000023/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1549575/000154957526000023/"
+     ],
      "total": 362064212,
      "positions": [
       {
@@ -5247,7 +5717,9 @@
      "q": "26Q2",
      "period": "2026-06-30",
      "filed": "2026-08-13",
-     "source": "https://www.sec.gov/Archives/edgar/data/1549575/000154957526000015/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1549575/000154957526000015/"
+     ],
      "total": 326749980,
      "positions": [
       {
@@ -5308,7 +5780,9 @@
      "q": "26Q1",
      "period": "2026-03-31",
      "filed": "2026-05-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1549575/000154957526000009/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1549575/000154957526000009/"
+     ],
      "total": 422885142,
      "positions": [
       {
@@ -5369,7 +5843,9 @@
      "q": "25Q4",
      "period": "2025-12-31",
      "filed": "2026-02-13",
-     "source": "https://www.sec.gov/Archives/edgar/data/1549575/000154957526000002/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1549575/000154957526000002/"
+     ],
      "total": 402040227,
      "positions": [
       {
@@ -5443,7 +5919,9 @@
      "q": "25Q3",
      "period": "2025-09-30",
      "filed": "2025-11-13",
-     "source": "https://www.sec.gov/Archives/edgar/data/1549575/000154957525000012/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1549575/000154957525000012/"
+     ],
      "total": 336857377,
      "positions": [
       {
@@ -5530,7 +6008,9 @@
      "q": "25Q2",
      "period": "2025-06-30",
      "filed": "2025-08-13",
-     "source": "https://www.sec.gov/Archives/edgar/data/1549575/000154957525000006/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1549575/000154957525000006/"
+     ],
      "total": 271601546,
      "positions": [
       {
@@ -5604,7 +6084,9 @@
      "q": "25Q1",
      "period": "2025-03-31",
      "filed": "2025-05-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1549575/000154957525000004/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1549575/000154957525000004/"
+     ],
      "total": 234824008,
      "positions": [
       {
@@ -5678,7 +6160,9 @@
      "q": "24Q4",
      "period": "2024-12-31",
      "filed": "2025-02-13",
-     "source": "https://www.sec.gov/Archives/edgar/data/1549575/000154957525000002/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1549575/000154957525000002/"
+     ],
      "total": 253439237,
      "positions": [
       {
@@ -5754,12 +6238,15 @@
    "id": "himalaya",
    "name": "Himalaya Capital",
    "alias": "李录",
+   "note": null,
    "quarters": [
     {
      "q": "26Q3",
      "period": "2026-09-30",
      "filed": "2026-11-16",
-     "source": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/"
+     ],
      "total": 3781431260,
      "positions": [
       {
@@ -5872,7 +6359,9 @@
      "q": "26Q2",
      "period": "2026-06-30",
      "filed": "2026-08-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000022/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000022/"
+     ],
      "total": 3702921099,
      "positions": [
       {
@@ -6063,7 +6552,9 @@
      "q": "26Q1",
      "period": "2026-03-31",
      "filed": "2026-05-15",
-     "source": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000013/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000013/"
+     ],
      "total": 3201226867,
      "positions": [
       {
@@ -6254,7 +6745,9 @@
      "q": "25Q4",
      "period": "2025-12-31",
      "filed": "2026-02-19",
-     "source": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000012/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000012/"
+     ],
      "total": 3568876223,
      "positions": [
       {
@@ -6393,7 +6886,9 @@
      "q": "25Q3",
      "period": "2025-09-30",
      "filed": "2025-11-12",
-     "source": "https://www.sec.gov/Archives/edgar/data/1709323/000204358525000015/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1709323/000204358525000015/"
+     ],
      "total": 3230264839,
      "positions": [
       {
@@ -6519,7 +7014,9 @@
      "q": "25Q2",
      "period": "2025-06-30",
      "filed": "2025-08-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1709323/000204358525000010/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1709323/000204358525000010/"
+     ],
      "total": 2689202442,
      "positions": [
       {
@@ -6645,7 +7142,9 @@
      "q": "25Q1",
      "period": "2025-03-31",
      "filed": "2025-05-15",
-     "source": "https://www.sec.gov/Archives/edgar/data/1709323/000204358525000004/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1709323/000204358525000004/"
+     ],
      "total": 2212436862,
      "positions": [
       {
@@ -6758,7 +7257,9 @@
      "q": "24Q4",
      "period": "2024-12-31",
      "filed": "2025-02-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1709323/000170932325000001/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1709323/000170932325000001/"
+     ],
      "total": 2711379783,
      "positions": [
       {
@@ -6873,12 +7374,15 @@
    "id": "hh",
    "name": "H&H International",
    "alias": "段永平",
+   "note": null,
    "quarters": [
     {
      "q": "26Q3",
      "period": "2026-09-30",
      "filed": "2026-11-16",
-     "source": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/"
+     ],
      "total": 17190742843,
      "positions": [
       {
@@ -7134,7 +7638,9 @@
      "q": "26Q2",
      "period": "2026-06-30",
      "filed": "2026-08-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000007/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000007/"
+     ],
      "total": 19100584155,
      "positions": [
       {
@@ -7403,7 +7909,9 @@
      "q": "26Q1",
      "period": "2026-03-31",
      "filed": "2026-05-19",
-     "source": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000005/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000005/"
+     ],
      "total": 20003996234,
      "positions": [
       {
@@ -7698,7 +8206,9 @@
      "q": "25Q4",
      "period": "2025-12-31",
      "filed": "2026-02-17",
-     "source": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000001/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000001/"
+     ],
      "total": 17488569921,
      "positions": [
       {
@@ -7889,7 +8399,9 @@
      "q": "25Q3",
      "period": "2025-09-30",
      "filed": "2025-11-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1759760/000175976025000002/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1759760/000175976025000002/"
+     ],
      "total": 14678516884,
      "positions": [
       {
@@ -8041,7 +8553,9 @@
      "q": "25Q2",
      "period": "2025-06-30",
      "filed": "2025-08-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1759760/000108514625005091/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1759760/000108514625005091/"
+     ],
      "total": 11533751094,
      "positions": [
       {
@@ -8193,7 +8707,9 @@
      "q": "25Q1",
      "period": "2025-03-31",
      "filed": "2025-05-15",
-     "source": "https://www.sec.gov/Archives/edgar/data/1759760/000108514625003301/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1759760/000108514625003301/"
+     ],
      "total": 12004289777,
      "positions": [
       {
@@ -8345,7 +8861,9 @@
      "q": "24Q4",
      "period": "2024-12-31",
      "filed": "2025-02-14",
-     "source": "https://www.sec.gov/Archives/edgar/data/1759760/000108514625001626/",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1759760/000108514625001626/"
+     ],
      "total": 14515943539,
      "positions": [
       {
