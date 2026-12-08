@@ -1,6 +1,6 @@
 # 公司追踪看板
 
-静态网站 + Python 定时任务。设计与口径见 [SPEC.md](SPEC.md)。目前有 PDD 和腾讯（0700.HK，说明见 SPEC_tencent）。
+静态网站 + Python 定时任务。设计与口径见 [SPEC.md](SPEC.md)。目前有 PDD、腾讯（0700.HK，说明见 SPEC_tencent）和英特尔（INTC）。
 
 ## 目录
 - `site/` 前端（HTML + d3，读 `data/` 下的 JSON）；`data/<公司>/` 数据；`scripts/` 抽取脚本；`.github/workflows/` 定时任务与部署。
@@ -50,3 +50,18 @@ python validate_tencent.py
 ```
 - `config.json` 参数：`pe_options/pe_default` 核心 PE；`disc_options/disc_default` 投资组合折扣；`ai_modes/ai_mode_default` AI 拖累口径（不扣 / 近 4 季 / 最新季 ×4）；`r_options/r_default` 零增长要求回报率；`tax_override` 非空则覆盖有效税率；`market_view` 一行市场观点。
 - 不做：日度回购、南向资金。定性内容不走 `qual_draft.py`，由外部 agent 按 `inbox/AGENT_PROMPT_tencent.md` 提交 PR。未完成：`op_exai` 之前季度的 AI 拖累（公司未披露，按 0 计）。研发费用公告不单列，表中为含研发的一般及行政。
+
+## 英特尔（INTC）
+- 数据：`data/intc/`。自动生成：`fin.json`（SEC 8-K 业绩新闻稿 + 10-Q / 10-K，百万美元）、`guide.json`、`val.json`、`hist.json`（XBRL，40 个季度）。手工或审核维护：`config.json`、`angles.json`、`log.json`、`holders.json`、`people.json`。页面：`site/intc.js`。
+- 任务：`edgar_intc`（每天两次；校验通过直接上线，未过开 PR，**合并即上线**；分部重述另开 issue）、`price`（含 INTC、MBLY）。定性内容由外部 agent 按 `inbox/AGENT_PROMPT_intc.md` 开 PR，`intc-qual-check` 校验格式，人工审核合并。
+- 手动触发：GitHub → Actions → `edgar_intc` / `price` → Run workflow。本地：
+```bash
+cd scripts
+SEC_USER_AGENT="姓名 邮箱" python edgar_intc.py check      # 或 backfill（回补 12 季）
+SEC_USER_AGENT="姓名 邮箱" python xbrl_intc_hist.py
+python price.py intc
+python validate_intc.py          # 校验最新季；validate_intc.py qual 校验定性文件
+```
+- `config.json` 参数：`r_options/r_default` 要求回报率；`g_options/g_default` 永续增长；`n_options/n_default` 超额回报期限（`null` = 永续）；`bv_basis_options/bv_basis_default` 账面 `book` / 有形 `tangible`；`cip_disc_options/cip_disc_default` 在建工程折扣；`roe_tiers` 三档情景（ROE、说明、默认概率）；`foundry_tier` 角度二当前判定的档位；`tsmc_roe_ref`、`tsmc_roe_note`、`tsmc_roe_q`（手工录入 `{"q","roe","source"}`）；`ref_2021`；`cfo_threshold_mn` 经营现金流门槛（TTM）；`rev_levels_mn` ROE 换算利润用的营收档；`mbly_shares_held_mn` Mobileye 持股数（百万股）；`price_ticker`、`mbly_ticker`；`market_view`；`calendar`。
+- 估值公式（前端实时计算）：B = 每股净资产（账面或有形）− 在建工程 × 折扣 ÷ 股数；P/B = 股价 ÷ B。永续：隐含 ROE = g + P/B ×（r − g），情景价 = B ×（ROE − g）÷（r − g）。N 年（g = 0）：AF =（1 −（1 + r）^−N）÷ r，隐含 ROE = r +（P/B − 1）÷ AF，情景价 = B ×（1 +（ROE − r）× AF）。实际 ROE = TTM 归母净利润 ÷（本季与 4 季前权益均值）。
+- 口径：资本开支为总额（含筹资活动中的购置设备付款）；合作方出资为扣除分配后的净额（26Q2 含回购 Apollo 持有的 Fab 34 股权）；在建工程只有 10-K 披露。

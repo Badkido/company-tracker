@@ -1,0 +1,49 @@
+name: edgar_intc
+on:
+  schedule:
+    - cron: "0 2,14 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - run: pip install -r requirements.txt
+      - id: x
+        name: Check new filings   # 退出码 0 = 通过，2 = 校验未过；其他视为任务失败
+        run: |
+          code=0; python scripts/edgar_intc.py check || code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          [ "$code" = 0 ] || [ "$code" = 2 ]
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      - name: Refresh P/B history after a 10-Q / 10-K
+        if: steps.x.outputs.periodic == 'true'
+        run: python scripts/xbrl_intc_hist.py
+        continue-on-error: true
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      - name: Publish when validation passed
+        if: steps.x.outputs.code == '0'
+        run: |
+          git config user.name "tracker-bot"; git config user.email "bot@users.noreply.github.com"
+          git add data/intc && (git diff --cached --quiet || git commit -m "edgar: update INTC financials" && git push)
+      - name: Note segment restatement (non-blocking)
+        if: steps.x.outputs.code == '0' && steps.x.outputs.restated == 'true'
+        run: gh issue create --title "英特尔分部数据被重述，请复核" --body-file data/intc/extract_report.txt
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Open PR when validation failed
+        if: steps.x.outputs.code == '2'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: intc-needs-review
+          title: "英特尔季报抽取未通过校验，请人工确认（合并即上线）"
+          body-path: data/intc/extract_report.txt
+          add-paths: data/intc

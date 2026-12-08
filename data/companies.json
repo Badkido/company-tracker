@@ -22,5 +22,17 @@
   "source": "hkex",
   "adapter": "hkex_tencent",
   "enabled": true
+ },
+ {
+  "id": "intc",
+  "name": "英特尔",
+  "ticker": "INTC",
+  "exchange": "NASDAQ",
+  "currency_report": "USD",
+  "currency_quote": "USD",
+  "source": "sec",
+  "cik": "0000050863",
+  "adapter": "edgar_intc",
+  "enabled": true
  }
 ]

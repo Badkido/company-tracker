@@ -1,0 +1,212 @@
+[
+ {
+  "id": "f1",
+  "date": "2025-08-18",
+  "quarter": "25Q3",
+  "kind": "financing",
+  "angle": [
+   "cash",
+   "val"
+  ],
+  "title": "软银认购 20 亿美元普通股",
+  "detail": "每股 23.00 美元，9 月 26 日交割。",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000126/a08182025form8-kex991.htm"
+ },
+ {
+  "id": "f2",
+  "date": "2025-08-22",
+  "quarter": "25Q3",
+  "kind": "financing",
+  "angle": [
+   "cash",
+   "val"
+  ],
+  "title": "美国政府投资 89 亿美元入股",
+  "detail": "每股 20.47 美元，资金来自 CHIPS 与 Secure Enclave 拨款；部分股份托管、按进度释放。",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000129/a08222025form8-kex991.htm"
+ },
+ {
+  "id": "f3",
+  "date": "2025-09-15",
+  "quarter": "25Q3",
+  "kind": "financing",
+  "angle": [
+   "cash",
+   "foundry"
+  ],
+  "title": "Nvidia 认购 50 亿美元普通股并合作开发芯片",
+  "detail": "每股 23.28 美元，12 月 26 日交割。",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000155/intc-20250915.htm"
+ },
+ {
+  "id": "m1",
+  "date": "2026-03-30",
+  "quarter": "26Q1",
+  "kind": "team",
+  "angle": [
+   "cash"
+  ],
+  "title": "首席法务官 April Miller Boise 离任",
+  "detail": "6 月 1 日生效。",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000069/intc-20260330.htm"
+ },
+ {
+  "id": "f4",
+  "date": "2026-04-08",
+  "quarter": "26Q2",
+  "kind": "financing",
+  "angle": [
+   "cash",
+   "val"
+  ],
+  "title": "回购 Apollo 持有的 Fab 34 合资公司 49% 股权",
+  "detail": "对价 142 亿美元，其中 65 亿美元过桥贷款。",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000072/intc-20260408.htm"
+ },
+ {
+  "id": "m2",
+  "date": "2026-04-24",
+  "quarter": "26Q2",
+  "kind": "team",
+  "angle": [
+   "cash"
+  ],
+  "title": "首席会计官 Scott Gawel 辞任",
+  "detail": "CFO Zinsner 兼任主要会计官。",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000083/intc-20260424.htm"
+ },
+ {
+  "id": "f5",
+  "date": "2026-04-30",
+  "quarter": "26Q2",
+  "kind": "financing",
+  "angle": [
+   "cash"
+  ],
+  "title": "发行 65 亿美元优先票据",
+  "detail": "2031–2066 年到期。",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782d8k.htm"
+ },
+ {
+  "id": "e1",
+  "date": "2026-07-21",
+  "quarter": "26Q3",
+  "kind": "event",
+  "angle": [
+   "foundry"
+  ],
+  "title": "Fortinet 成为 Foundry 具名客户",
+  "detail": "安全处理器采用 Intel 4。",
+  "source": "https://www.cnbc.com/2026/07/21/intel-foundry-lands-fortinet-as-first-customer-for-security-chips.html"
+ },
+ {
+  "id": "f6",
+  "date": "2026-08-10",
+  "quarter": "26Q3",
+  "kind": "financing",
+  "angle": [
+   "cash",
+   "val"
+  ],
+  "title": "公开增发普通股，定价每股 95 美元",
+  "detail": "10-Q 披露净募资 226 亿美元。",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670dex992.htm"
+ },
+ {
+  "id": "e2",
+  "date": "2026-10-29",
+  "quarter": "26Q4",
+  "kind": "event",
+  "angle": [
+   "cash",
+   "val"
+  ],
+  "title": "Q3 财报：Q4 指引营收 150–160 亿美元、non-GAAP 毛利率 38%",
+  "detail": "CFO 称 PC 放缓至少持续到 2027 年上半年。",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm"
+ },
+ {
+  "id": "l1",
+  "date": "2026-11-13",
+  "quarter": "26Q4",
+  "kind": "legal",
+  "angle": [
+   "val"
+  ],
+  "title": "股东提起证券集体诉讼",
+  "detail": "据律所公告，指控涉及 PC 业务披露。",
+  "source": "https://www.financialcontent.com/article/bizwire-2026-11-16-securities-class-action-filed-against-intel-corporation-intc-investors-encouraged-to-contact-kirby-mcinerney-llp"
+ },
+ {
+  "id": "e3",
+  "date": "2026-11-18",
+  "quarter": "26Q4",
+  "kind": "event",
+  "angle": [
+   "foundry"
+  ],
+  "title": "首个 18A 外部客户（匿名）与 Microsoft EMIB 合作",
+  "detail": "规模、产品与时间表未披露。",
+  "source": "https://www.trendforce.com/news/2026/11/19/news-intel-scores-dual-foundry-wins-microsoft-named-first-emib-customer-tan-says-18a-secures-first-external-deal/"
+ },
+ {
+  "id": "e4",
+  "date": "2026-12-02",
+  "quarter": "26Q4",
+  "kind": "event",
+  "angle": [
+   "foundry"
+  ],
+  "title": "报道：Tesla 与英特尔讨论 AI 芯片代工备用方案",
+  "detail": "双方未确认。",
+  "source": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/"
+ },
+ {
+  "id": "q1",
+  "date": "2026-10-29",
+  "quarter": "26Q3",
+  "kind": "qa",
+  "angle": [
+   "cash"
+  ],
+  "title": "2027 年是增长投入年，大概率没有正自由现金流",
+  "detail": "CFO 回应 UBS：投资节点要求至少 20% 的投资回报。",
+  "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/"
+ },
+ {
+  "id": "q2",
+  "date": "2026-10-29",
+  "quarter": "26Q3",
+  "kind": "qa",
+  "angle": [
+   "cash"
+  ],
+  "title": "毛利率增量传导仍倾向 40%–60%",
+  "detail": "CFO 回应 Bernstein 关于毛利率走势的提问。",
+  "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/"
+ },
+ {
+  "id": "q3",
+  "date": "2026-10-29",
+  "quarter": "26Q3",
+  "kind": "qa",
+  "angle": [
+   "cash"
+  ],
+  "title": "服务器 CPU 供给可能仍无法完全满足客户需求",
+  "detail": "CFO 回应摩根大通关于 DCAI 供给的提问。",
+  "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/"
+ },
+ {
+  "id": "q4",
+  "date": "2026-10-29",
+  "quarter": "26Q3",
+  "kind": "qa",
+  "angle": [
+   "cash"
+  ],
+  "title": "Fab 28 事故 Q4 影响约 3 亿美元，Q1 可能类似",
+  "detail": "CFO 回应 Melius：几乎全部为 10nm 服务器产品。",
+  "source": "https://www.fool.com/earnings/call-transcripts/2026/10/30/intel-intc-q3-2026-earnings-call-transcript/"
+ }
+]

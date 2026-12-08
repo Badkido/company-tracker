@@ -1,0 +1,26 @@
+[
+ {
+  "name": "陈立武（Lip-Bu Tan）",
+  "age": 66,
+  "title": "首席执行官、董事",
+  "edu": "南洋理工大学物理学士；MIT 核工程硕士；旧金山大学 MBA",
+  "background": "2025-03 任 CEO；曾任 Cadence CEO（2009–2021）；华登国际创始人",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+ },
+ {
+  "name": "David Zinsner",
+  "age": 57,
+  "title": "执行副总裁、首席财务官",
+  "edu": "范德堡大学 MBA；卡内基梅隆大学工业管理学士",
+  "background": "2022-01 加入；曾任美光 CFO、Affirmed Networks 总裁兼 COO、ADI 与 Intersil CFO",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+ },
+ {
+  "name": "Naga Chandrasekaran",
+  "age": 51,
+  "title": "执行副总裁、首席技术与运营官兼 Intel Foundry 总经理",
+  "edu": "马德拉斯大学机械工程学士；俄克拉荷马州立大学机械工程硕士、博士",
+  "background": "2024-08 加入；此前在美光工作 23 年，任技术开发高级副总裁",
+  "source": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+ }
+]

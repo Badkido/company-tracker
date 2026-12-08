@@ -114,6 +114,179 @@
     </div>
   </section>
 
+  <section class="page" id="intc" hidden>
+    <div class="headrow"><h1>INTC · 英特尔</h1><span class="d" id="in-date">—</span></div>
+    <div class="tiles">
+      <div class="tile"><span class="lab" id="in-price-lab">股价（美元）</span><span class="num" id="in-price">—</span></div>
+      <div class="tile"><span class="lab" id="in-mcap-lab">市值（亿美元）</span><span class="num" id="in-mcap">—</span></div>
+      <div class="tile"><span class="lab" id="in-pb-lab">P/B</span><span class="num" id="in-pb">—</span></div>
+      <div class="tile"><span class="lab" id="in-ptbv-lab">P/TBV</span><span class="num" id="in-ptbv">—</span></div>
+      <div class="tile"><span class="lab" id="in-roe-lab">隐含 ROE</span><span class="num" id="in-roe">—</span></div>
+      <div class="tile"><span class="lab" id="in-pe-lab">PE TTM（non-GAAP）</span><span class="num" id="in-pe">—</span></div>
+      <div class="tile"><span class="lab" id="in-nd-lab">净债务（亿美元）</span><span class="num" id="in-nd">—</span></div>
+    </div>
+    <p class="view"><b>市场观点</b><span id="in-view"></span></p>
+
+    <div class="sub" role="tablist" aria-label="英特尔">
+      <button class="tab intab" role="tab" data-tab="in-profile" aria-selected="false">公司档案</button>
+      <button class="tab intab" role="tab" data-tab="in-track" aria-selected="true">判断与追踪</button>
+      <button class="tab intab" role="tab" data-tab="in-flow" aria-selected="false">变化与事件</button>
+    </div>
+
+    <section class="sec" id="in-profile" hidden>
+      <div class="card wide">
+        <h3>核心财务（滚动 4 季度）</h3>
+        <p class="note">单位：亿美元（另注除外）。灰色行为比率或其中项。数据取自季度业绩新闻稿（SEC 8-K）与 10-Q / 10-K。分部收入含内部交易；外部代工收入、服务器出货量与 ASP、良率未纳入定量表；分部口径以最新重述为准。</p>
+        <div class="scroll"><table id="t-in-fin"></table></div>
+      </div>
+      <div class="card wide">
+        <h3>主要股东</h3>
+        <p class="note">持股 ≥5% 的股东及战略股东。来自 2026 年 DEF 14A 与之后的 13G / 8-K；占比为申报时点口径，均早于 2026 年 8 月增发。</p>
+        <div class="scroll"><table id="t-in-hold"><thead><tr><th>股东</th><th>类型</th><th>股数（亿股）</th><th>占比</th><th>入股日期与价格</th><th>截至</th><th>说明</th></tr></thead><tbody></tbody></table></div>
+      </div>
+      <div class="card wide">
+        <h3>管理团队</h3>
+        <p class="note">来自 FY2025 10-K“高管”部分，只列高管；已剔除 2026-06 离任的首席法务官。年龄为年报口径。</p>
+        <div class="scroll"><table id="t-in-people"><thead><tr><th>姓名</th><th>年龄</th><th>职位</th><th>学历</th><th>经历</th></tr></thead><tbody></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="sec" id="in-track">
+      <div class="card wide">
+        <div class="formula" id="in-over"></div>
+        <p class="take" id="in-points"></p>
+      </div>
+      <div class="card wide anglehead" id="in-head-cash"></div>
+      <div class="card wide">
+        <h3>定性跟踪</h3>
+        <p class="note">高亮 = 最新财报之后的新条目。</p>
+        <div id="in-qual-cash"></div>
+      </div>
+      <div class="card wide">
+        <h3>定量指标</h3>
+        <div class="scroll"><table id="t-in-m1"></table></div>
+      </div>
+      <div class="card wide">
+        <h3>资金缺口与外部融资</h3>
+        <p class="note">外部融资合计 = 债务净额 + 公开发行 + 战略入股 + 合作方出资净额 + 出售子公司股权 + 政府补贴。</p>
+        <div class="scroll"><table id="t-in-gap"></table></div>
+      </div>
+      <div class="card wide">
+        <h3>指引 vs 实际</h3>
+        <p class="note"><span id="in-guide-note"></span></p>
+        <div class="scroll"><table id="t-in-guide"></table></div>
+      </div>
+      <div class="card">
+        <h3>经营现金流、资本开支与调整后 FCF（亿美元）</h3>
+        <div class="chart" id="in-c-cash"></div>
+      </div>
+      <div class="card">
+        <h3>CCPG 与 DCAI 经营利润（亿美元）</h3>
+        <div class="chart" id="in-c-seg"></div>
+      </div>
+      <div class="card wide">
+        <h3>外部融资来源与资本开支（亿美元）</h3>
+        <div class="chart" id="in-c-ext"></div>
+      </div>
+      <div class="card wide anglehead" id="in-head-foundry"></div>
+      <div class="card wide">
+        <h3>客户清单</h3>
+        <p class="note">灰色行为未经公司确认的报道。</p>
+        <div class="scroll"><table id="t-in-cust"><thead><tr><th>客户</th><th>类型</th><th>节点 / 技术</th><th>状态</th><th>日期</th><th>说明</th></tr></thead><tbody></tbody></table></div>
+      </div>
+      <div class="card wide">
+        <h3>里程碑</h3>
+        <div class="scroll"><table id="t-in-mile"><thead><tr><th>里程碑</th><th>目标时间</th><th>状态</th><th>说明与来源</th></tr></thead><tbody></tbody></table></div>
+      </div>
+      <div class="card wide">
+        <h3>其他定性跟踪</h3>
+        <div id="in-qual-foundry"></div>
+      </div>
+      <div class="card wide">
+        <h3>定量指标</h3>
+        <div class="scroll"><table id="t-in-m2"></table></div>
+        <p class="note">Foundry 收入大部分来自 Intel 自家产品，内部转移价格由公司决定；合并毛利率同时受产品组合和定价影响，是滞后确认指标。</p>
+      </div>
+      <div class="card wide">
+        <h3>non-GAAP 毛利率与 Foundry 经营亏损率</h3>
+        <div class="chart" id="in-c-gm"></div>
+      </div>
+      <div class="card wide anglehead" id="in-head-val"></div>
+      <div class="card wide">
+        <h3>定性跟踪</h3>
+        <p class="note">评级只记录变化事实，不记录目标价。</p>
+        <div id="in-qual-val"></div>
+      </div>
+      <div class="card">
+        <h3>净资产拆解</h3>
+        <div class="opts"><span class="lab">在建工程折扣</span><span id="in-cip" class="optrow"></span></div>
+        <div class="scroll"><table id="t-in-nav"></table></div>
+        <p class="take" id="in-mult"></p>
+      </div>
+      <div class="card">
+        <h3>现价隐含 ROE</h3>
+        <p class="note">永续：ROE* = g + P/B ×（r − g）；N 年：ROE* = r +（P/B − 1）÷ 年金系数。</p>
+        <div class="opts"><span class="lab">净资产口径</span><span id="in-basis" class="optrow"></span></div><div class="opts"><span class="lab">要求回报率 r</span><span id="in-r" class="optrow"></span></div><div class="opts"><span class="lab">永续增长 g</span><span id="in-g" class="optrow"></span><span class="note1" id="in-g-note"></span></div><div class="opts"><span class="lab">超额回报期限</span><span id="in-n" class="optrow"></span></div>
+        <div class="tiles" id="in-result"></div>
+      </div>
+      <div class="card">
+        <h3>敏感性矩阵</h3>
+        <p class="note">每格为隐含 ROE（占 TSMC 比例）；框内为当前选择。</p>
+        <div class="scroll"><table id="t-in-matrix"></table></div>
+      </div>
+      <div class="card">
+        <h3>ROE 换算成利润</h3>
+        <p class="note">所需年净利润 = 隐含 ROE × 所选口径净资产。</p>
+        <div class="scroll"><table id="t-in-need"></table></div>
+      </div>
+      <div class="card wide" id="in-tiers">
+        <h3>情景档位</h3>
+        <p class="note">框内为角度二当前判定的档位；概率可调，三档合计须为 100%。</p>
+        <div class="chart pos" id="in-c-pos"></div>
+        <div class="scroll"><table id="t-in-tiers"></table></div>
+      </div>
+      <div class="card">
+        <h3>ROE 参考阶梯</h3>
+        <div class="scroll"><table id="t-in-ladder"></table></div>
+      </div>
+      <div class="card">
+        <h3>P/B 与 P/TBV（季度末，近 40 季 + 现价）</h3>
+        <div class="chart" id="in-c-hist"></div>
+      </div>
+      <div class="card wide">
+        <h3>管理层问答</h3>
+        <p class="note">最多 4 条；高亮 = 最新一季。</p>
+        <div class="scroll"><table id="t-in-qa"><thead><tr><th>财报季</th><th>要点</th><th>补充</th><th>角度</th></tr></thead><tbody></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="sec" id="in-flow" hidden>
+      <div class="card wide">
+        <h3>未来日历</h3>
+        <div class="scroll"><table id="t-in-cal"><thead><tr><th>时间</th><th>事项</th><th>角度</th></tr></thead><tbody></tbody></table></div>
+      </div>
+      <div class="card wide">
+        <h3>事件流</h3>
+        <p class="note">高亮 = 最新财报之后新发生。</p>
+        <div class="opts"><span class="lab">筛选</span><span id="in-filter" class="optrow"></span></div>
+        <div class="scroll"><table id="t-in-event"><thead><tr><th>日期</th><th>类别</th><th>角度</th><th>事件</th><th>说明</th></tr></thead><tbody></tbody></table></div>
+      </div>
+    </section>
+
+    <div class="card">
+      <h3>数据局限</h3>
+      <ul class="limits">
+        <li>外部代工收入只在 10-Q 的 MD&amp;A 里给出，暂未纳入定量表；Foundry 收入大部分是对 Intel 自家产品的内部收入，盈亏受内部转移价格影响。</li>
+        <li>服务器出货量与 ASP 只有管理层的定性描述。</li>
+        <li>良率、产能没有数字披露。</li>
+        <li>现金流量表只给年初至今数，部分单季为差分。</li>
+        <li>分部口径多次重述，跨口径不可比；23Q4 没有现行口径的分部数据。</li>
+        <li>在建工程只在 10-K 附注中披露（10-Q 不给），季中沿用上一年末。</li>
+        <li>Mobileye 为合并子公司，持股市值仅供参考，不调整净资产。</li>
+      </ul>
+    </div>
+  </section>
+
   <section class="page" id="investors" hidden>
     <div class="headrow"><h1>价值投资人持仓</h1><span class="d" id="inv-date">—</span></div>
     <div class="card">
@@ -299,6 +472,7 @@
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script src="app.js"></script>
 <script src="tencent.js"></script>
+<script src="intc.js"></script>
 <script src="investors.js"></script>
 </body>
 </html>
