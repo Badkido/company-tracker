@@ -89,7 +89,7 @@ def split_factor(old, new):
     price = (new["value"] / new["shares"]) / (old["value"] / old["shares"])
     for s in SPLITS:
         for f in (s, 1 / s):
-            if abs(ratio / f - 1) < 0.001 and abs(price * f - 1) < 0.35:
+            if abs(ratio / f - 1) < 0.02 and abs(price * f - 1) < 0.25:
                 return f
     return None
 
@@ -113,7 +113,7 @@ def diff(cur, prev):
             p["split"] = split_factor(old, new)
             base = old["shares"] * (p["split"] or 1)
             p["chg"] = round(new["shares"] / base - 1, 4) if base else None
-            p["action"] = "hold" if p["split"] or new["shares"] == base else "add" if new["shares"] > base else "trim"
+            p["action"] = "hold" if abs(new["shares"] - base) < 1 else "add" if new["shares"] > base else "trim"
         del p["unit"]
         out.append(p)
     return sorted(out, key=lambda p: (-p["value"], p["name"]))

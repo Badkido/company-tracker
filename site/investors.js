@@ -34,7 +34,7 @@
     a.href = href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = text; a.style.color = 'inherit';
     td.appendChild(a);
   }
-  const changeText = (p) => (p.split ? '拆股' : p.chg ? (Math.abs(p.chg) > 10 ? `${d3.format(',.0f')(p.chg + 1)} 倍` : d3.format('+.1%')(p.chg)) : '—');
+  const changeText = (p) => (p.split ? `拆股${p.chg ? ' ' + d3.format('+.1%')(p.chg) : ''}` : p.chg ? (Math.abs(p.chg) > 10 ? `${d3.format(',.0f')(p.chg + 1)} 倍` : d3.format('+.1%')(p.chg)) : '—');
 
   function changes(investors) {
     const rows = investors.flatMap((inv) => {
