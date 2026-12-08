@@ -4255,8 +4255,8 @@
        "value": 2084825149,
        "weight": 0.1018,
        "prev_shares": 6206730,
-       "chg": -0.3451,
-       "split": null,
+       "chg": -0.0177,
+       "split": 0.6666666666666666,
        "action": "trim"
       },
       {
@@ -4836,9 +4836,9 @@
        "value": 2817787754,
        "weight": 0.1735,
        "prev_shares": 41020231,
-       "chg": 0.4969,
-       "split": null,
-       "action": "add"
+       "chg": -0.0021,
+       "split": 1.5,
+       "action": "trim"
       },
       {
        "cusip": "90353T100",
@@ -7769,8 +7769,8 @@
        "value": 166085748,
        "weight": 0.0087,
        "prev_shares": 601400,
-       "chg": -0.3356,
-       "split": null,
+       "chg": -0.0033,
+       "split": 0.6666666666666666,
        "action": "trim"
       },
       {
