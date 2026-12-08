@@ -1,0 +1,11 @@
+{
+ "_note": "CIK 已按 EDGAR 申报主体名称核对（2026-12-08）。Pershing 自 26Q2 起由母公司 Pershing Square Inc. 申报；同一季度有多个主体时取 ciks 中靠前的一个。",
+ "quarters": 8,
+ "investors": [
+  {"id": "berkshire", "name": "Berkshire Hathaway", "alias": "伯克希尔", "ciks": ["0001067983"]},
+  {"id": "pershing", "name": "Pershing Square", "alias": "Ackman", "ciks": ["0002026053", "0001336528"]},
+  {"id": "pabrai", "name": "Dalal Street", "alias": "Pabrai", "ciks": ["0001549575"]},
+  {"id": "himalaya", "name": "Himalaya Capital", "alias": "李录", "ciks": ["0001709323"]},
+  {"id": "hh", "name": "H&H International", "alias": "段永平", "ciks": ["0001759760"]}
+ ]
+}
