@@ -100,7 +100,8 @@
   }
 
   async function main() {
-    const [data, other] = await Promise.all([load('investors/holdings.json'), load('investors/other.json')]);
+    const [data, manual, hk] = await Promise.all(['holdings', 'other', 'hk'].map((n) => load(`investors/${n}.json`)));
+    const other = [...hk.entries, ...manual.entries];  // 港股自动查询，其余手工
     const list = data.investors;
     $('inv-date').textContent = `13F 更新于 ${data.updated}`;
     changes(list);
@@ -120,14 +121,15 @@
     pick(list[0]);
 
     const name = Object.fromEntries(list.map((i) => [i.id, i.alias]));
-    const none = list.filter((i) => !other.entries.some((e) => e.investor === i.id)).map((i) => i.alias);
-    $('iv-other-note').textContent = `手工清单，只收原始披露，更新于 ${other.updated}。${none.length ? `暂无记录：${none.join('、')}（不代表没有非美股持仓）。` : ''}`;
-    body($('t-iv-other'), other.entries, (tr, e) => {
+    const none = list.filter((i) => !other.some((e) => e.investor === i.id)).map((i) => i.alias);
+    $('iv-other-note').textContent = `只收原始披露。港股每周自动查询（最近 ${hk.checked}，近 30 天有申报的高亮）；其他市场手工维护（${manual.updated}）。${none.length ? `暂无记录：${none.join('、')}（不代表没有非美股持仓）。` : ''}`;
+    body($('t-iv-other'), other, (tr, e) => {
+      if (e.market === '香港' && Date.parse(hk.checked) - Date.parse(e.asof) <= 30 * 864e5) tr.className = 'new';
       cell(tr, name[e.investor], 'nowrap');
       cell(tr, e.name + (e.note ? `（${e.note}）` : ''));
       cell(tr, e.market, 'nowrap');
       cell(tr, e.value_usd_mn == null ? '—' : d3.format(',')(e.value_usd_mn), 'n');
-      cell(tr, e.pct_company == null ? '—' : pct(e.pct_company), 'n');
+      cell(tr, e.pct_company == null ? '—' : d3.format(e.market === '香港' ? '.2%' : '.1%')(e.pct_company), 'n');  // 5% 门槛附近要两位小数
       cell(tr, e.weight == null ? '—' : pct(e.weight), 'n');
       cell(tr, e.asof, 'nowrap');
       link(cell(tr, ''), e.source, e.via);

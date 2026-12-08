@@ -20,7 +20,7 @@ python validate.py pdd
 需要的仓库 Secrets：`SEC_USER_AGENT`（"姓名 邮箱"）、`ANTHROPIC_API_KEY`。
 
 ## 投资人持仓
-`scripts/investors.py` 抓 `data/investors/config.json` 里各家最近 8 季的 13F 全部持仓，写 `holdings.json`；任一申报与其封面页合计对不上就整体不写。随 `13f` 任务每周运行。非美股清单 `data/investors/other.json` 手工维护（只收原始披露），建议每季 13F 截止后更新。
+`scripts/investors.py` 抓 `data/investors/config.json` 里各家最近 8 季的 13F 全部持仓，写 `holdings.json`；任一申报与其封面页合计对不上就整体不写。随 `13f` 任务每周运行。港股由 `scripts/hk_investors.py` 按 `config.json` 的 `hk_names` 查披露易，写 `hk.json`（`hkdi` 任务每周一运行）。其他市场清单 `other.json` 手工维护（只收原始披露），建议每季 13F 截止后更新。
 
 ## 改手工参数
 只改 `data/pdd/config.json`（税率、`eps26e_rmb`、`market_view`、13F 名单与 CIK/CUSIP、模型名）。其他 JSON 由脚本生成；情景表 `scen.json` 手工维护。
