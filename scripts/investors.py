@@ -65,14 +65,20 @@ def aggregate(rows):
     return out
 
 
-def quarter_holdings(filings):
-    """Apply one quarter's filings in order: original/restatement replaces, 'new holdings' adds."""
-    rows, used = [], None
+def entity_rows(filings):
+    """One filer, one quarter, in filing order: original/restatement replaces, 'new holdings' adds."""
+    rows = []
     for f in sorted(filings, key=lambda f: (f["filed"], f["accession"])):
         amend, new = read_filing(f)
         rows = rows + new if amend == "NEW HOLDINGS" else new
-        used = f
-    return aggregate(rows), used
+    return rows, f
+
+
+def quarter_holdings(entities, exclude):
+    """Add up the filers of one investor. -> (positions, filings used, largest filer first)."""
+    parts = sorted((entity_rows(fs) for fs in entities), key=lambda p: -sum(r["value"] for r in p[0]))
+    rows = [r for part, _ in parts for r in part if r["cusip"] not in exclude]
+    return aggregate(rows), [f for _, f in parts]
 
 
 def split_factor(old, new):
@@ -120,23 +126,20 @@ def previous_quarter_end(period):
 
 def run_investor(inv, n):
     by_period = {}
-    for cik in inv["ciks"]:  # first CIK that reported a quarter wins, to avoid double counting
-        found = {}
+    for cik in inv["ciks"]:
         for f in list_filings(cik):
-            found.setdefault(f["period"], []).append(f)
-        for period, fs in found.items():
-            by_period.setdefault(period, fs)
+            by_period.setdefault(f["period"], {}).setdefault(cik, []).append(f)
     periods = sorted(by_period)[-(n + 1):]  # one extra quarter to compare the oldest shown one against
-    books = {p: quarter_holdings(by_period[p]) for p in periods}
+    books = {p: quarter_holdings(by_period[p].values(), inv.get("exclude_cusips", [])) for p in periods}
     quarters = []
     for p in periods[-n:]:
-        cur, f = books[p]
+        cur, used = books[p]
         prev = books.get(previous_quarter_end(p))
-        quarters.append({"q": quarter_of(p), "period": p, "filed": f["filed"],
-                         "source": filing_url(f["cik"], f["accession"], ""),
+        quarters.append({"q": quarter_of(p), "period": p, "filed": max(f["filed"] for f in used),
+                         "sources": [filing_url(f["cik"], f["accession"], "") for f in used],
                          "total": sum(x["value"] for x in cur.values()),
                          "positions": diff(cur, prev[0] if prev else None)})
-    return {k: inv[k] for k in ("id", "name", "alias")} | {"quarters": quarters[::-1]}
+    return {k: inv.get(k) for k in ("id", "name", "alias", "note")} | {"quarters": quarters[::-1]}
 
 
 def main():
