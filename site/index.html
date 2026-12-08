@@ -114,6 +114,40 @@
     </div>
   </section>
 
+  <section class="page" id="investors" hidden>
+    <div class="headrow"><h1>价值投资人持仓</h1><span class="d" id="inv-date">—</span></div>
+    <div class="card">
+      <h3>最新一季重要变动</h3>
+      <p class="note">新建、清仓，以及股数增减超过 10%。同一投资人内按占比（本季与上季取大者）排序。13F 为季末快照，约 45 天滞后。</p>
+      <div class="scroll"><table id="t-iv-chg"><thead><tr><th>投资人</th><th>股票</th><th>动作</th><th class="n">股数变化</th><th class="n">上季占比</th><th class="n">本季占比</th></tr></thead><tbody></tbody></table></div>
+    </div>
+    <div class="card">
+      <h3>共同持仓</h3>
+      <p class="note">最新一季有两家及以上持有的公司（不同股份类别合并），数字为各自组合占比。</p>
+      <div class="scroll"><table id="t-iv-common"><thead><tr></tr></thead><tbody></tbody></table></div>
+    </div>
+    <div class="card">
+      <h3>各家持仓与历史</h3>
+      <div class="opts"><span id="iv-pick" class="optrow"></span></div>
+      <p class="note" id="iv-meta"></p>
+      <div class="scroll"><table id="t-iv-hold"><thead><tr></tr></thead><tbody></tbody></table></div>
+    </div>
+    <div class="card">
+      <h3>非美股持仓（辅助）</h3>
+      <p class="note" id="iv-other-note"></p>
+      <div class="scroll"><table id="t-iv-other"><thead><tr><th>投资人</th><th>股票</th><th>上市地</th><th class="n">市值（百万美元）</th><th class="n">占对方股本</th><th class="n">占基金净值</th><th>截至</th><th>来源</th></tr></thead><tbody></tbody></table></div>
+    </div>
+    <div class="card">
+      <h3>数据局限</h3>
+      <ul class="limits">
+        <li>13F 只含美股多头（含 ADR、期权），没有现金、空头和大多数非美股；占比是占 13F 组合，不是占总资产。</li>
+        <li>公司换代码（CUSIP 变更）会显示成一笔清仓加一笔新建。</li>
+        <li>股数变化不区分主动买卖与分拆、换股；整数倍拆股自动识别；拆股当季又有买卖的，要在 data/investors/config.json 的 splits 里登记，否则会显示成加减仓。</li>
+        <li>非美股清单不完整，且更新慢于 13F。Pabrai 部分取自 WAGN ETF，不代表其私募基金。</li>
+      </ul>
+    </div>
+  </section>
+
   <section class="page" id="tencent" hidden>
     <div class="headrow"><h1>0700.HK · 腾讯控股</h1><span class="d" id="tx-date">—</span></div>
     <div class="tiles">
@@ -265,5 +299,6 @@
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script src="app.js"></script>
 <script src="tencent.js"></script>
+<script src="investors.js"></script>
 </body>
 </html>

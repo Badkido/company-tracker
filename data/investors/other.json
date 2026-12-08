@@ -1,0 +1,230 @@
+{
+ "_note": "手工清单，只收原始披露；每季度人工更新。market 为上市地。",
+ "updated": "2026-12-08",
+ "entries": [
+  {
+   "investor": "berkshire",
+   "name": "三菱商事",
+   "market": "日本",
+   "value_usd_mn": 9207,
+   "pct_company": 0.10800000000000001,
+   "weight": null,
+   "asof": "2025-12-31",
+   "via": "2025 年股东信",
+   "source": "https://www.berkshirehathaway.com/letters/2025ltr.pdf"
+  },
+  {
+   "investor": "berkshire",
+   "name": "伊藤忠商事",
+   "market": "日本",
+   "value_usd_mn": 8886,
+   "pct_company": 0.10099999999999999,
+   "weight": null,
+   "asof": "2025-12-31",
+   "via": "2025 年股东信",
+   "source": "https://www.berkshirehathaway.com/letters/2025ltr.pdf"
+  },
+  {
+   "investor": "berkshire",
+   "name": "三井物产",
+   "market": "日本",
+   "value_usd_mn": 8785,
+   "pct_company": 0.10400000000000001,
+   "weight": null,
+   "asof": "2025-12-31",
+   "via": "2025 年股东信",
+   "source": "https://www.berkshirehathaway.com/letters/2025ltr.pdf"
+  },
+  {
+   "investor": "berkshire",
+   "name": "丸红",
+   "market": "日本",
+   "value_usd_mn": 4468,
+   "pct_company": 0.098,
+   "weight": null,
+   "asof": "2025-12-31",
+   "via": "2025 年股东信",
+   "source": "https://www.berkshirehathaway.com/letters/2025ltr.pdf"
+  },
+  {
+   "investor": "berkshire",
+   "name": "住友商事",
+   "market": "日本",
+   "value_usd_mn": 4022,
+   "pct_company": 0.09699999999999999,
+   "weight": null,
+   "asof": "2025-12-31",
+   "via": "2025 年股东信",
+   "source": "https://www.berkshirehathaway.com/letters/2025ltr.pdf"
+  },
+  {
+   "investor": "pabrai",
+   "name": "TAV Havalimanlari（机场运营）",
+   "market": "土耳其",
+   "value_usd_mn": 18.0,
+   "pct_company": null,
+   "weight": 0.0847,
+   "asof": "2026-06-30",
+   "via": "WAGN ETF 年报",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000811030/000113322826012211/pweft-efp26982_ncsr.htm"
+  },
+  {
+   "investor": "pabrai",
+   "name": "Gimat Magazacilik（零售）",
+   "market": "土耳其",
+   "value_usd_mn": 16.1,
+   "pct_company": null,
+   "weight": 0.0757,
+   "asof": "2026-06-30",
+   "via": "WAGN ETF 年报",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000811030/000113322826012211/pweft-efp26982_ncsr.htm"
+  },
+  {
+   "investor": "pabrai",
+   "name": "Reysas GYO（仓储地产）",
+   "market": "土耳其",
+   "value_usd_mn": 10.1,
+   "pct_company": null,
+   "weight": 0.0473,
+   "asof": "2026-06-30",
+   "via": "WAGN ETF 年报",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000811030/000113322826012211/pweft-efp26982_ncsr.htm"
+  },
+  {
+   "investor": "pabrai",
+   "name": "TAB Gida（餐饮）",
+   "market": "土耳其",
+   "value_usd_mn": 9.7,
+   "pct_company": null,
+   "weight": 0.0454,
+   "asof": "2026-06-30",
+   "via": "WAGN ETF 年报",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000811030/000113322826012211/pweft-efp26982_ncsr.htm"
+  },
+  {
+   "investor": "pabrai",
+   "name": "Reysas Lojistik（物流）",
+   "market": "土耳其",
+   "value_usd_mn": 9.2,
+   "pct_company": null,
+   "weight": 0.043,
+   "asof": "2026-06-30",
+   "via": "WAGN ETF 年报",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000811030/000113322826012211/pweft-efp26982_ncsr.htm"
+  },
+  {
+   "investor": "pabrai",
+   "name": "Edelweiss Financial Services",
+   "market": "印度",
+   "value_usd_mn": 18.6,
+   "pct_company": null,
+   "weight": 0.0874,
+   "asof": "2026-06-30",
+   "via": "WAGN ETF 年报",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000811030/000113322826012211/pweft-efp26982_ncsr.htm"
+  },
+  {
+   "investor": "pabrai",
+   "name": "Nuvama Wealth Management",
+   "market": "印度",
+   "value_usd_mn": 10.6,
+   "pct_company": null,
+   "weight": 0.05,
+   "asof": "2026-06-30",
+   "via": "WAGN ETF 年报",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000811030/000113322826012211/pweft-efp26982_ncsr.htm"
+  },
+  {
+   "investor": "pabrai",
+   "name": "Topicus.com",
+   "market": "加拿大",
+   "value_usd_mn": 9.7,
+   "pct_company": null,
+   "weight": 0.0458,
+   "asof": "2026-06-30",
+   "via": "WAGN ETF 年报",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000811030/000113322826012211/pweft-efp26982_ncsr.htm"
+  },
+  {
+   "investor": "pabrai",
+   "name": "Constellation Software",
+   "market": "加拿大",
+   "value_usd_mn": 9.5,
+   "pct_company": null,
+   "weight": 0.0448,
+   "asof": "2026-06-30",
+   "via": "WAGN ETF 年报",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000811030/000113322826012211/pweft-efp26982_ncsr.htm"
+  },
+  {
+   "investor": "pabrai",
+   "name": "Lumine Group",
+   "market": "加拿大",
+   "value_usd_mn": 9.5,
+   "pct_company": null,
+   "weight": 0.0448,
+   "asof": "2026-06-30",
+   "via": "WAGN ETF 年报",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000811030/000113322826012211/pweft-efp26982_ncsr.htm"
+  },
+  {
+   "investor": "pabrai",
+   "name": "Sygnity",
+   "market": "波兰",
+   "value_usd_mn": 1.4,
+   "pct_company": null,
+   "weight": 0.0065,
+   "asof": "2026-06-30",
+   "via": "WAGN ETF 年报",
+   "source": "https://www.sec.gov/Archives/edgar/data/0000811030/000113322826012211/pweft-efp26982_ncsr.htm"
+  },
+  {
+   "investor": "hh",
+   "name": "泡泡玛特（9992）",
+   "market": "香港",
+   "value_usd_mn": null,
+   "pct_company": 0.0801,
+   "weight": null,
+   "asof": "2026-09-01",
+   "via": "披露易权益披露",
+   "source": "https://di.hkex.com.hk/di/NSForm1.aspx?fn=IS20260905E00004",
+   "note": "1.067 亿股权益，其中 1,000 万股为实物交割衍生品；申报人段永平"
+  },
+  {
+   "investor": "himalaya",
+   "name": "邮储银行 H 股（1658）",
+   "market": "香港",
+   "value_usd_mn": null,
+   "pct_company": 0.0496,
+   "weight": null,
+   "asof": "2025-05-08",
+   "via": "披露易权益披露",
+   "source": "https://di.hkex.com.hk/di/NSForm1.aspx?fn=IS20250513E00008",
+   "note": "占 H 股；9.86 亿股。已降至 5% 以下，现状未知"
+  },
+  {
+   "investor": "himalaya",
+   "name": "比亚迪 H 股（1211）",
+   "market": "香港",
+   "value_usd_mn": null,
+   "pct_company": 0.0497,
+   "weight": null,
+   "asof": "2021-11-08",
+   "via": "披露易权益披露",
+   "source": "https://di.hkex.com.hk/di/NSForm1.aspx?fn=IS20211111E00105",
+   "note": "占 H 股；5,456 万股。已降至 5% 以下，现状未知"
+  },
+  {
+   "investor": "himalaya",
+   "name": "中国中车 H 股（1766）",
+   "market": "香港",
+   "value_usd_mn": null,
+   "pct_company": 0.0497,
+   "weight": null,
+   "asof": "2018-06-26",
+   "via": "披露易权益披露",
+   "source": "https://di.hkex.com.hk/di/NSForm1.aspx?fn=IS20180629E00047",
+   "note": "占 H 股；2.17 亿股。已降至 5% 以下，现状未知"
+  }
+ ]
+}

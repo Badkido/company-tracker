@@ -308,6 +308,7 @@ function buildNav(companies) {
   };
   mk('总览', 'overview');
   companies.filter((c) => c.enabled).forEach((c) => mk(`${c.name} ${c.ticker}`, c.id));
+  mk('投资人', 'investors');
   const add = document.createElement('button');
   add.className = 'tab';
   add.disabled = true;
@@ -321,7 +322,7 @@ function buildNav(companies) {
   const h = location.hash.slice(1);
   if (['pdd-profile', 'pdd-track', 'pdd-change'].includes(h)) { showPage('pdd'); showTab(h); }
   else if (h === 'tencent' || h.startsWith('tx-')) showPage('tencent');
-  else showPage(h === 'overview' ? 'overview' : 'pdd');
+  else showPage(h === 'overview' || h === 'investors' ? h : 'pdd');
 }
 
 // ---- main ----
