@@ -1,0 +1,20 @@
+name: tmp-intc-fetch
+on:
+  push:
+    branches: [intc]
+    paths: [scripts/tmp_fetch_sec.py, .github/workflows/tmp-intc-fetch.yml]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install requests
+      - run: python scripts/tmp_fetch_sec.py
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      - uses: actions/upload-artifact@v4
+        with: { name: sec-raw, path: sec_raw, retention-days: 3 }
