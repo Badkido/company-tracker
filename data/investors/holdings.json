@@ -5,7 +5,7 @@
    "id": "berkshire",
    "name": "Berkshire Hathaway",
    "alias": "伯克希尔",
-   "note": null,
+   "note": "2026 年起 CEO 为 Greg Abel，变动不能都视为巴菲特本人的决定。",
    "quarters": [
     {
      "q": "26Q3",
@@ -5648,7 +5648,7 @@
    "id": "pabrai",
    "name": "Dalal Street",
    "alias": "Pabrai",
-   "note": null,
+   "note": "13F 只覆盖美股，Pabrai 的大量仓位在美国以外，见下方非美股清单。",
    "quarters": [
     {
      "q": "26Q3",
