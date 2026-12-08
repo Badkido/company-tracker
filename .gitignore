@@ -5,3 +5,6 @@ data/pdd/pr_body.md
 data/pdd/extract_report.txt
 .claude/
 scripts/.cache_tencent/
+
+# 本地私人研究材料，不上传
+_private/
