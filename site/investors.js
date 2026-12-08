@@ -124,7 +124,7 @@
     $('iv-other-note').textContent = `手工清单，只收原始披露，更新于 ${other.updated}。${none.length ? `暂无记录：${none.join('、')}（不代表没有非美股持仓）。` : ''}`;
     body($('t-iv-other'), other.entries, (tr, e) => {
       cell(tr, name[e.investor], 'nowrap');
-      cell(tr, e.name);
+      cell(tr, e.name + (e.note ? `（${e.note}）` : ''));
       cell(tr, e.market, 'nowrap');
       cell(tr, e.value_usd_mn == null ? '—' : d3.format(',')(e.value_usd_mn), 'n');
       cell(tr, e.pct_company == null ? '—' : pct(e.pct_company), 'n');

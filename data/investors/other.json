@@ -177,6 +177,54 @@
    "asof": "2026-06-30",
    "via": "WAGN ETF 年报",
    "source": "https://www.sec.gov/Archives/edgar/data/0000811030/000113322826012211/pweft-efp26982_ncsr.htm"
+  },
+  {
+   "investor": "hh",
+   "name": "泡泡玛特（9992）",
+   "market": "香港",
+   "value_usd_mn": null,
+   "pct_company": 0.0801,
+   "weight": null,
+   "asof": "2026-09-01",
+   "via": "披露易权益披露",
+   "source": "https://di.hkex.com.hk/di/NSForm1.aspx?fn=IS20260905E00004",
+   "note": "1.067 亿股权益，其中 1,000 万股为实物交割衍生品；申报人段永平"
+  },
+  {
+   "investor": "himalaya",
+   "name": "邮储银行 H 股（1658）",
+   "market": "香港",
+   "value_usd_mn": null,
+   "pct_company": 0.0496,
+   "weight": null,
+   "asof": "2025-05-08",
+   "via": "披露易权益披露",
+   "source": "https://di.hkex.com.hk/di/NSForm1.aspx?fn=IS20250513E00008",
+   "note": "占 H 股；9.86 亿股。已降至 5% 以下，现状未知"
+  },
+  {
+   "investor": "himalaya",
+   "name": "比亚迪 H 股（1211）",
+   "market": "香港",
+   "value_usd_mn": null,
+   "pct_company": 0.0497,
+   "weight": null,
+   "asof": "2021-11-08",
+   "via": "披露易权益披露",
+   "source": "https://di.hkex.com.hk/di/NSForm1.aspx?fn=IS20211111E00105",
+   "note": "占 H 股；5,456 万股。已降至 5% 以下，现状未知"
+  },
+  {
+   "investor": "himalaya",
+   "name": "中国中车 H 股（1766）",
+   "market": "香港",
+   "value_usd_mn": null,
+   "pct_company": 0.0497,
+   "weight": null,
+   "asof": "2018-06-26",
+   "via": "披露易权益披露",
+   "source": "https://di.hkex.com.hk/di/NSForm1.aspx?fn=IS20180629E00047",
+   "note": "占 H 股；2.17 亿股。已降至 5% 以下，现状未知"
   }
  ]
 }
