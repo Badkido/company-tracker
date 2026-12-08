@@ -4255,8 +4255,8 @@
        "value": 2084825149,
        "weight": 0.1018,
        "prev_shares": 6206730,
-       "chg": -0.0177,
-       "split": 0.6666666666666666,
+       "chg": -0.3451,
+       "split": null,
        "action": "trim"
       },
       {
@@ -7769,8 +7769,8 @@
        "value": 166085748,
        "weight": 0.0087,
        "prev_shares": 601400,
-       "chg": -0.0033,
-       "split": 0.6666666666666666,
+       "chg": -0.3356,
+       "split": null,
        "action": "trim"
       },
       {
