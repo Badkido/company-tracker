@@ -89,12 +89,12 @@ def split_factor(old, new):
     price = (new["value"] / new["shares"]) / (old["value"] / old["shares"])
     for s in SPLITS:
         for f in (s, 1 / s):
-            if abs(ratio / f - 1) < 0.02 and abs(price * f - 1) < 0.25:
+            if abs(ratio / f - 1) < 0.001 and abs(price * f - 1) < 0.35:
                 return f
     return None
 
 
-def diff(cur, prev):
+def diff(cur, prev, known=None):
     """Positions of this quarter with the change against prev (None = no prior quarter to compare)."""
     total = sum(p["value"] for p in cur.values())
     out = []
@@ -110,7 +110,8 @@ def diff(cur, prev):
         elif not new:
             p["action"] = "exit"
         else:
-            p["split"] = split_factor(old, new)
+            # exact multiples are detected; a split with trading in the same quarter is listed in config
+            p["split"] = (known or {}).get(p["cusip"]) or split_factor(old, new)
             base = old["shares"] * (p["split"] or 1)
             p["chg"] = round(new["shares"] / base - 1, 4) if base else None
             p["action"] = "hold" if abs(new["shares"] - base) < 1 else "add" if new["shares"] > base else "trim"
@@ -124,7 +125,7 @@ def previous_quarter_end(period):
     return {3: f"{y - 1}-12-31", 6: f"{y}-03-31", 9: f"{y}-06-30", 12: f"{y}-09-30"}[m]
 
 
-def run_investor(inv, n):
+def run_investor(inv, n, splits=()):
     by_period = {}
     for cik in inv["ciks"]:
         for f in list_filings(cik):
@@ -138,7 +139,8 @@ def run_investor(inv, n):
         quarters.append({"q": quarter_of(p), "period": p, "filed": max(f["filed"] for f in used),
                          "sources": [filing_url(f["cik"], f["accession"], "") for f in used],
                          "total": sum(x["value"] for x in cur.values()),
-                         "positions": diff(cur, prev[0] if prev else None)})
+                         "positions": diff(cur, prev[0] if prev else None,
+                                           {s["cusip"]: s["factor"] for s in splits if s["period"] == p})})
     return {k: inv.get(k) for k in ("id", "name", "alias", "note")} | {"quarters": quarters[::-1]}
 
 
@@ -146,7 +148,7 @@ def main():
     cfg = load("investors", "config")
     out = []
     for inv in cfg["investors"]:
-        r = run_investor(inv, cfg["quarters"])
+        r = run_investor(inv, cfg["quarters"], cfg.get("splits", []))
         latest = r["quarters"][0]
         print(f"{inv['name']}: {len(r['quarters'])} quarters, latest {latest['q']} "
               f"{sum(p['shares'] > 0 for p in latest['positions'])} positions ${latest['total'] / 1e9:,.2f}bn")

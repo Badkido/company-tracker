@@ -1,6 +1,9 @@
 {
  "_note": "CIK 已按 EDGAR 申报主体名称核对（2026-12-08）。Pershing 自 26Q2 起由母公司 Pershing Square Inc. 申报；25Q2–26Q1 母公司与子公司分别申报不同的持仓，同一季度的多个主体相加。",
  "quarters": 8,
+ "splits": [
+  {"cusip": "11271J107", "period": "2025-12-31", "factor": 1.5, "_note": "Brookfield Corp 3 拆 2，2025-10-09，https://bn.brookfield.com/press-releases/brookfield-corporation-announces-completion-three-two-stock-split"}
+ ],
  "investors": [
   {"id": "berkshire", "name": "Berkshire Hathaway", "alias": "伯克希尔", "ciks": ["0001067983"],
    "note": "2026 年起 CEO 为 Greg Abel，变动不能都视为巴菲特本人的决定。"},
