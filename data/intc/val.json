@@ -1,6 +1,6 @@
 {
  "shares_mn": 5315,
- "stale": false,
+ "stale": true,
  "price": 53.65,
  "price_date": "2026-12-16",
  "mbly_price": 4.42
